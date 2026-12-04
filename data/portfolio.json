@@ -1,12 +1,11 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-04T18:01:16.807Z",
+  "updatedAt": "2026-12-04T18:41:39.623Z",
   "profile": {
     "name": "Ghoummach Abdelilah",
     "role": "Full Stack Developer",
     "location": "Morocco (El Jadida)",
-    "email": "abdelilahghoummach21@gmail.com",
-    "phone": "+212 713 927 870"
+    "email": "abdelilahghoummach21@gmail.com"
   },
   "categories": {
     "projects": [
@@ -50,8 +49,8 @@
         "fr": "Portfolio de Brahim BlankDigi"
       },
       "description": {
-        "en": "Personal portfolio website built with HTML, CSS and JavaScript.",
-        "fr": "Site portfolio personnel conçu en HTML, CSS et JavaScript."
+        "en": "Designed and developed Brahim's personal portfolio with HTML, CSS and JavaScript.",
+        "fr": "Conception et développement du portfolio personnel de Brahim en HTML, CSS et JavaScript."
       },
       "category": "frontend",
       "categoryLabel": {
@@ -73,7 +72,7 @@
       "year": 2026,
       "featured": true,
       "published": true,
-      "order": 1,
+      "order": 2,
       "updatedAt": "2026-12-04T00:00:00.000Z"
     },
     {
@@ -83,8 +82,8 @@
         "fr": "Cake Napoli"
       },
       "description": {
-        "en": "Modern and responsive cake and coffee shop website with elegant UI design.",
-        "fr": "Site web moderne et responsive pour une pâtisserie-café avec un design élégant."
+        "en": "Designed and developed a modern, responsive cake and coffee shop website using React, Vite and CSS.",
+        "fr": "Conception et développement d’un site moderne et responsive pour une pâtisserie-café avec React, Vite et CSS."
       },
       "category": "frontend",
       "categoryLabel": {
@@ -106,7 +105,7 @@
       "year": 2026,
       "featured": true,
       "published": true,
-      "order": 2,
+      "order": 3,
       "updatedAt": "2026-12-04T00:00:00.000Z"
     },
     {
@@ -116,8 +115,8 @@
         "fr": "Café Napoli"
       },
       "description": {
-        "en": "Modern and responsive café restaurant website with elegant UI design.",
-        "fr": "Site web moderne et responsive pour un café-restaurant avec un design élégant."
+        "en": "Designed and developed a modern, responsive café restaurant website using React, Vite and CSS.",
+        "fr": "Conception et développement d’un site moderne et responsive pour un café-restaurant avec React, Vite et CSS."
       },
       "category": "frontend",
       "categoryLabel": {
@@ -139,7 +138,7 @@
       "year": 2026,
       "featured": true,
       "published": true,
-      "order": 3,
+      "order": 4,
       "updatedAt": "2026-12-04T00:00:00.000Z"
     },
     {
@@ -149,8 +148,8 @@
         "fr": "Portfolio personnel pour designer"
       },
       "description": {
-        "en": "Design and development of a portfolio website in HTML, CSS and JavaScript.",
-        "fr": "Conception et développement d'un portfolio en HTML, CSS et JavaScript."
+        "en": "Designed and developed a portfolio website for designer Chakir Abdelwahed using HTML, CSS and JavaScript.",
+        "fr": "Conception et développement du portfolio du designer Chakir Abdelwahed en HTML, CSS et JavaScript."
       },
       "category": "frontend",
       "categoryLabel": {
@@ -172,7 +171,7 @@
       "year": 2025,
       "featured": true,
       "published": true,
-      "order": 4,
+      "order": 5,
       "updatedAt": "2026-12-04T00:00:00.000Z"
     },
     {
@@ -182,8 +181,8 @@
         "fr": "Portfolio de projets de construction"
       },
       "description": {
-        "en": "Showcasing completed projects with detailed plans and real-time updates.",
-        "fr": "Présentation des projets réalisés avec des plans détaillés et des mises à jour."
+        "en": "Built a portfolio to present completed construction projects, detailed plans and project updates using React, CSS and EmailJS.",
+        "fr": "Création d’un portfolio présentant des projets de construction réalisés, des plans détaillés et des mises à jour avec React, CSS et EmailJS."
       },
       "category": "frontend",
       "categoryLabel": {
@@ -205,7 +204,7 @@
       "year": 2024,
       "featured": true,
       "published": true,
-      "order": 5,
+      "order": 6,
       "updatedAt": "2026-12-04T00:00:00.000Z"
     },
     {
@@ -215,8 +214,8 @@
         "fr": "Mustapha Bendra"
       },
       "description": {
-        "en": "Design and development of a portfolio website in HTML, CSS and JavaScript.",
-        "fr": "Conception et développement d’un site web portfolio en HTML, CSS et JavaScript."
+        "en": "Designed and developed Mustapha Bendra's personal portfolio with HTML, CSS and JavaScript.",
+        "fr": "Conception et développement du portfolio personnel de Mustapha Bendra en HTML, CSS et JavaScript."
       },
       "category": "frontend",
       "categoryLabel": {
@@ -236,9 +235,9 @@
       "liveUrl": "https://mustaphabendra-two.vercel.app/",
       "githubUrl": "",
       "year": 2026,
-      "featured": false,
+      "featured": true,
       "published": true,
-      "order": 6,
+      "order": 1,
       "updatedAt": "2026-12-04T18:01:16.722Z"
     }
   ],
@@ -486,7 +485,7 @@
     {
       "id": "Mustapha-Bendra",
       "clientName": "Mustapha Bendra",
-      "businessName": "Candidat PFE 2027",
+      "businessName": "Mustapha Bendra",
       "description": {
         "en": "Digital business card",
         "fr": "Carte de visite numérique"

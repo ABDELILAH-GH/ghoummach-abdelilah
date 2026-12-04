@@ -2626,3 +2626,8 @@ button {
 }
 .portfolio-empty,
 .portfolio-data-status { grid-column: 1 / -1; color: var(--text-light); text-align: center; padding: 16px; }
+
+/* Compact, evidence-led skill lists */
+.skill-language-tags { gap: 8px; }
+.language-item { margin-bottom: 12px; }
+.language-info { margin-bottom: 0; }

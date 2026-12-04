@@ -21,15 +21,15 @@ const translations = {
         hero_subtitle: "I specialize in building modern and responsive websites using HTML, CSS, JavaScript, Laravel, and React.",
         download_cv: "Download My CV",
         our_offer: "My Offer", contact_me: "Contact Me",
-        years_exp: "Years Experience", scroll_down: "Scroll Down",
+        scroll_down: "Scroll Down",
         about_subtitle: "Get to Know Me", about_title1: "About", about_title2: "Me",
-        about_intro: "I'm a passionate full-stack developer with 3+ years of experience crafting robust web applications.",
+        about_intro: "I'm a full-stack developer focused on building useful web projects with modern technologies.",
         about_bio: "My journey in programming started with C++, and I've since expanded my expertise to include modern web technologies. I specialize in both backend (PHP/Laravel, Python, Express.js) and frontend (React, Next.js) development.",
         personal_details: "Personal Details",
         full_name: "Full Name:", email: "Email:", phone: "Phone:", location: "Location:",
         location_value: "Morocco (El Jadida)",
         achievements: "Achievements",
-        achievement1: "5+ Projects Completed", achievement2: "1+ Happy Clients",
+        achievement1: "5+ Projects Completed", achievement2: "15+ Happy Clients",
         achievement3: "Full Stack Certification", achievement4: "Open Source Contributor",
         quote_text: "\"Code is like humor. When you have to explain it, it's bad.\"",
         skills_subtitle: "What I Offer", skills_title1: "Technical", skills_title2: "Skills",
@@ -110,8 +110,10 @@ const translations = {
         chatbot_placeholder: "Ask me about my work...",
         chatbot_hint: "Answers are based only on Ghoummach's profile.",
         chatbot_open: "Open assistant", chatbot_close: "Close assistant",
-        chatbot_greeting: "👋 Hi! I'm Ghoummach's AI assistant. Ask me about his skills, experience, projects, or how to contact him.",
-        chatbot_fallback: "I don't have specific information about that. Try asking about skills, experience, projects, contact details, or availability.",
+        chatbot_region: "Virtual assistant", chatbot_questions: "Suggested questions",
+        chatbot_question: "Your question", chatbot_send: "Send message", chatbot_typing: "Assistant is typing",
+        chatbot_greeting: "👋 Hi! I'm Ghoummach's AI assistant. Ask me about his skills, projects, or how to contact him.",
+        chatbot_fallback: "I don't have specific information about that. Try asking about skills, projects, contact details, or availability.",
         page_title: "Ghoummach Abdelilah | Full Stack Developer"
     },
     fr: {
@@ -125,15 +127,15 @@ const translations = {
         hero_subtitle: "Je suis spécialisé dans la création de sites web modernes et responsives en utilisant HTML, CSS, JavaScript, Laravel et React.",
         download_cv: "Télécharger mon CV",
         our_offer: "Mon Offre", contact_me: "Me Contacter",
-        years_exp: "Années d'Expérience", scroll_down: "Défiler",
+        scroll_down: "Défiler",
         about_subtitle: "Apprenez à me connaître", about_title1: "À propos", about_title2: "de moi",
-        about_intro: "Je suis un développeur full-stack passionné avec plus de 3 ans d'expérience dans la création d'applications web robustes.",
+        about_intro: "Je suis un développeur full-stack passionné, axé sur la création de projets web utiles avec des technologies modernes.",
         about_bio: "Mon parcours en programmation a commencé avec le C++, et j'ai depuis élargi mon expertise aux technologies web modernes. Je me spécialise à la fois dans le backend (PHP/Laravel, Python, Express.js) et le frontend (React, Next.js).",
         personal_details: "Détails Personnels",
         full_name: "Nom Complet :", email: "Email :", phone: "Téléphone :", location: "Localisation :",
         location_value: "Maroc (El Jadida)",
         achievements: "Réalisations",
-        achievement1: "5+ Projets Réalisés", achievement2: "1+ Clients Satisfaits",
+        achievement1: "5+ Projets Réalisés", achievement2: "15+ Clients Satisfaits",
         achievement3: "Certification Full Stack", achievement4: "Contributeur Open Source",
         quote_text: "\"Le code est comme l'humour. Quand on doit l'expliquer, c'est mauvais.\"",
         skills_subtitle: "Ce que j'offre", skills_title1: "Compétences", skills_title2: "Techniques",
@@ -214,8 +216,10 @@ const translations = {
         chatbot_placeholder: "Posez une question sur mon travail...",
         chatbot_hint: "Réponses basées uniquement sur le profil de Ghoummach.",
         chatbot_open: "Ouvrir l'assistant", chatbot_close: "Fermer l'assistant",
-        chatbot_greeting: "👋 Bonjour ! Je suis l'assistant IA de Ghoummach. Posez-moi une question sur ses compétences, son expérience, ses projets ou ses coordonnées.",
-        chatbot_fallback: "Je n'ai pas d'information précise à ce sujet. Essayez une question sur les compétences, l'expérience, les projets, les coordonnées ou les disponibilités.",
+        chatbot_region: "Assistant virtuel", chatbot_questions: "Questions suggérées",
+        chatbot_question: "Votre question", chatbot_send: "Envoyer le message", chatbot_typing: "L’assistant écrit",
+        chatbot_greeting: "👋 Bonjour ! Je suis l'assistant IA de Ghoummach. Posez-moi une question sur ses compétences, ses projets ou ses coordonnées.",
+        chatbot_fallback: "Je n'ai pas d'information précise à ce sujet. Essayez une question sur les compétences, les projets, les coordonnées ou les disponibilités.",
         page_title: "Ghoummach Abdelilah | Développeur Full Stack"
     }
 };
@@ -1112,19 +1116,13 @@ const CHATBOT_KNOWLEDGE = {
             id: 'who',
             keywords: ['who', 'you', 'yourself', 'name', 'about you', 'introduce', 'ghoummach', 'abdelilah'],
             title: 'Who is Ghoummach Abdelilah?',
-            answer: "I'm **Ghoummach Abdelilah**, a Full Stack Developer & Freelancer from El Jadida, Morocco. With 3+ years of experience, I specialize in building modern, scalable web applications using C++, Python, PHP/Laravel, and React/Next.js. I'm passionate about clean code and open source."
-        },
-        {
-            id: 'experience',
-            keywords: ['experience', 'years', 'how long', 'seniority', 'worked', 'background'],
-            title: 'How many years of experience?',
-            answer: "I have **3+ years** of professional experience as a full-stack developer. I've completed 5+ projects for clients, specializing in both backend (Laravel, Express.js, Python) and frontend (React, Next.js) development."
+            answer: "I'm **Ghoummach Abdelilah**, a Full Stack Developer & Freelancer from El Jadida, Morocco. I build modern web projects using C++, Python, PHP/Laravel, and React/Next.js, and I'm passionate about clean code and open source."
         },
         {
             id: 'skills',
             keywords: ['skills', 'technologies', 'tech stack', 'what can you do', 'expertise', 'know', 'stack'],
             title: 'What are your main skills?',
-            answer: "My main technical skills:\n\n**Languages:** C++ (90%), JavaScript ES2023 (92%), PHP (88%), Python (85%)\n\n**Frontend:** React, Next.js, Bootstrap, HTML5/CSS3\n\n**Backend:** Laravel, Express.js\n\n**Databases:** MySQL, MongoDB\n\n**Tools:** Git, GitHub\n\n**Languages:** Arabic (native), French (fluent), English (professional)"
+            answer: "My main technical skills:\n\n**Languages:** C++, JavaScript ES2023, PHP, Python\n\n**Frontend:** React, Next.js, Bootstrap, HTML5/CSS3\n\n**Backend:** Laravel, Express.js\n\n**Databases:** MySQL, MongoDB\n\n**Tools:** Git, GitHub\n\n**Languages:** Arabic (native), French (fluent), English (professional)"
         },
         {
             id: 'services',
@@ -1136,7 +1134,7 @@ const CHATBOT_KNOWLEDGE = {
             id: 'contact',
             keywords: ['contact', 'email', 'phone', 'reach', 'hire', 'available', 'availability', 'call'],
             title: 'How to contact you?',
-            answer: "You can reach me through:\n\n📧 **Email:** abdelilahghoummach21@gmail.com\n📱 **Phone:** +212 713 927 870\n📍 **Location:** El Jadida, Morocco (Remote friendly)\n\nI typically respond within **24 hours**. I'm currently accepting freelance projects."
+            answer: "You can reach me through:\n\n📧 **Email:** abdelilahghoummach21@gmail.com\n📍 **Location:** El Jadida, Morocco (Remote friendly)\n\nI typically respond within **24 hours**. I'm currently accepting freelance projects."
         },
         {
             id: 'projects',
@@ -1190,7 +1188,7 @@ const CHATBOT_KNOWLEDGE = {
             id: 'clients',
             keywords: ['clients', 'happy', 'testimonial', 'feedback', 'reviews', 'trust'],
             title: 'What do your clients say?',
-            answer: "My clients consistently praise my:\n\n• Technical skills\n• Creativity\n• Attention to detail\n• Professionalism\n\nOne testimonial from Chakir Abdelwahed (Motion Designer): *\"Ghoummach delivered an outstanding personal portfolio for me. His technical skills, creativity, and attention to detail exceeded my expectations.\"*"
+            answer: "I have worked with **15+ happy clients**. They especially value my:\n\n• Technical skills\n• Creativity\n• Attention to detail\n• Professionalism\n\nOne testimonial from Chakir Abdelwahed (Motion Designer): *\"Ghoummach delivered an outstanding personal portfolio for me. His technical skills, creativity, and attention to detail exceeded my expectations.\"*"
         }
     ],
     fr: [
@@ -1198,19 +1196,13 @@ const CHATBOT_KNOWLEDGE = {
             id: 'who',
             keywords: ['qui', 'toi', 'vous', 'présente', 'présentation', 'nom', 'ghoummach', 'abdelilah'],
             title: 'Qui est Ghoummach Abdelilah ?',
-            answer: "Je suis **Ghoummach Abdelilah**, développeur Full Stack & Freelance basé à El Jadida, Maroc. Avec plus de 3 ans d'expérience, je me spécialise dans la création d'applications web modernes et évolutives en C++, Python, PHP/Laravel et React/Next.js. Passionné par le code propre et l'open source."
-        },
-        {
-            id: 'experience',
-            keywords: ['expérience', 'années', 'combien', 'ancienneté', 'parcours', 'background'],
-            title: "Combien d'années d'expérience ?",
-            answer: "J'ai **plus de 3 ans** d'expérience professionnelle en tant que développeur full-stack. J'ai réalisé plus de 5 projets pour mes clients, en me spécialisant à la fois dans le backend (Laravel, Express.js, Python) et le frontend (React, Next.js)."
+            answer: "Je suis **Ghoummach Abdelilah**, développeur Full Stack & Freelance basé à El Jadida, Maroc. Je crée des projets web avec C++, Python, PHP/Laravel et React/Next.js, et je suis passionné par le code propre et l'open source."
         },
         {
             id: 'skills',
             keywords: ['compétences', 'skills', 'technologies', 'stack', 'maîtrise', 'sait faire', 'expertise'],
             title: 'Quelles sont vos compétences ?',
-            answer: "Mes compétences techniques principales :\n\n**Langages :** C++ (90%), JavaScript ES2023 (92%), PHP (88%), Python (85%)\n\n**Frontend :** React, Next.js, Bootstrap, HTML5/CSS3\n\n**Backend :** Laravel, Express.js\n\n**Bases de données :** MySQL, MongoDB\n\n**Outils :** Git, GitHub\n\n**Langues :** Arabe (natif), Français (courant), Anglais (professionnel)"
+            answer: "Mes compétences techniques principales :\n\n**Langages :** C++, JavaScript ES2023, PHP, Python\n\n**Frontend :** React, Next.js, Bootstrap, HTML5/CSS3\n\n**Backend :** Laravel, Express.js\n\n**Bases de données :** MySQL, MongoDB\n\n**Outils :** Git, GitHub\n\n**Langues :** Arabe (natif), Français (courant), Anglais (professionnel)"
         },
         {
             id: 'services',
@@ -1222,7 +1214,7 @@ const CHATBOT_KNOWLEDGE = {
             id: 'contact',
             keywords: ['contact', 'email', 'téléphone', 'joindre', 'embaucher', 'disponible', 'disponibilité', 'appeler'],
             title: 'Comment vous contacter ?',
-            answer: "Vous pouvez me joindre via :\n\n📧 **Email :** abdelilahghoummach21@gmail.com\n📱 **Téléphone :** +212 713 927 870\n📍 **Localisation :** El Jadida, Maroc (à distance possible)\n\nJe réponds généralement sous **24 heures**. Je suis actuellement disponible pour des projets freelance."
+            answer: "Vous pouvez me joindre via :\n\n📧 **Email :** abdelilahghoummach21@gmail.com\n📍 **Localisation :** El Jadida, Maroc (à distance possible)\n\nJe réponds généralement sous **24 heures**. Je suis actuellement disponible pour des projets freelance."
         },
         {
             id: 'projects',
@@ -1276,7 +1268,7 @@ const CHATBOT_KNOWLEDGE = {
             id: 'clients',
             keywords: ['clients', 'satisfaits', 'témoignage', 'avis', 'feedback', 'confiance'],
             title: 'Que disent vos clients ?',
-            answer: "Mes clients apprécient particulièrement :\n\n• Mes compétences techniques\n• Ma créativité\n• Mon souci du détail\n• Mon professionnalisme\n\nUn témoignage de Chakir Abdelwahed (Motion Designer) : *\"Ghoummach a livré un portfolio personnel exceptionnel pour moi. Ses compétences techniques, sa créativité et son souci du détail ont dépassé mes attentes.\"*"
+            answer: "J'ai accompagné **plus de 15 clients satisfaits**. Ils apprécient particulièrement :\n\n• Mes compétences techniques\n• Ma créativité\n• Mon souci du détail\n• Mon professionnalisme\n\nUn témoignage de Chakir Abdelwahed (Motion Designer) : *\"Ghoummach a livré un portfolio personnel exceptionnel pour moi. Ses compétences techniques, sa créativité et son souci du détail ont dépassé mes attentes.\"*"
         }
     ]
 };
@@ -1299,6 +1291,8 @@ function initChatbot() {
     const focusableSelector = 'button:not([disabled]), a[href], input:not([disabled]), [tabindex]:not([tabindex="-1"])';
     let isOpen = false;
     let hasGreeted = false;
+    let languageVersion = 0;
+    const responseTimers = new Set();
 
     // ----- Ouvrir / Fermer -----
     const openChat = () => {
@@ -1365,7 +1359,7 @@ function initChatbot() {
     // ----- Message d'accueil -----
     function greet() {
         const greeting = t('chatbot_greeting') ||
-            "👋 Hi! I'm Ghoummach's AI assistant. Ask me anything about his skills, experience, projects, or how to contact him. Or pick a suggestion below!";
+            "👋 Hi! I'm Ghoummach's AI assistant. Ask me about his skills, projects, or how to contact him. Or pick a suggestion below!";
         addMessage('bot', greeting);
         renderSuggestions();
     }
@@ -1385,7 +1379,7 @@ function initChatbot() {
 
         if (isLoading) {
             content.innerHTML = '<div class="typing-indicator"><span></span><span></span><span></span></div>';
-            msg.setAttribute('aria-label', 'Assistant is typing');
+            msg.setAttribute('aria-label', t('chatbot_typing'));
         } else {
             // Support **gras** et sauts de ligne
             content.innerHTML = formatMessage(text);
@@ -1437,9 +1431,12 @@ function initChatbot() {
     function showTypingThenAnswer(answer) {
         const typingMsg = addMessage('bot', '', true);
         const delay = 400 + Math.random() * 400;
+        const responseLanguageVersion = languageVersion;
 
-        setTimeout(() => {
+        const timer = setTimeout(() => {
+            responseTimers.delete(timer);
             typingMsg.remove();
+            if (responseLanguageVersion !== languageVersion) return;
             addMessage('bot', answer);
 
             // Re-proposer des suggestions après la réponse
@@ -1461,6 +1458,7 @@ function initChatbot() {
                 });
             }
         }, delay);
+        responseTimers.add(timer);
     }
 
     // ----- Recherche de la meilleure réponse -----
@@ -1522,24 +1520,35 @@ function initChatbot() {
                 "I don't have specific information about that. 🤔 Try asking about my **skills**, **experience**, **projects**, **contact info**, or **availability**. You can also pick a suggestion below!"
             );
 
-            // Re-proposer les suggestions
-            setTimeout(() => renderSuggestions(), 1200);
         }
     });
 
-    // ----- Mettre à jour les suggestions au changement de langue -----
-    const originalSwitchLanguage = window.switchLanguage;
-    if (typeof originalSwitchLanguage === 'function') {
-        window.switchLanguage = function(lang) {
-            originalSwitchLanguage(lang);
-            if (hasGreeted && isOpen) {
-                suggestionsEl.innerHTML = '';
-                renderSuggestions();
-            }
-            // Mettre à jour les placeholders
-            if (input) {
-                input.placeholder = t('chatbot_placeholder') || 'Posez votre question...';
-            }
-        };
+    // Repartir dans la langue sélectionnée pour éviter de laisser des réponses
+    // et suggestions dans l'ancienne langue.
+    function updateChatbotLanguage() {
+        languageVersion++;
+        responseTimers.forEach(timer => clearTimeout(timer));
+        responseTimers.clear();
+        messagesEl.replaceChildren();
+        suggestionsEl.replaceChildren();
+        hasGreeted = false;
+
+        container.setAttribute('aria-label', t('chatbot_region'));
+        toggle.setAttribute('aria-label', t(isOpen ? 'chatbot_close' : 'chatbot_open'));
+        if (closeBtn) closeBtn.setAttribute('aria-label', t('chatbot_close'));
+        suggestionsEl.setAttribute('aria-label', t('chatbot_questions'));
+        input.placeholder = t('chatbot_placeholder');
+        const questionLabel = form.querySelector('label[for="chatbot-input"]');
+        if (questionLabel) questionLabel.textContent = t('chatbot_question');
+        const sendButton = form.querySelector('.chatbot-send');
+        if (sendButton) sendButton.setAttribute('aria-label', t('chatbot_send'));
+
+        if (isOpen) {
+            greet();
+            hasGreeted = true;
+        }
     }
+
+    document.addEventListener('portfolio:languagechange', updateChatbotLanguage);
+    updateChatbotLanguage();
 }
