@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ghoummach-abdelilah-1ufx.vercel.app/sitemap.xml

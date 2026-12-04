@@ -1,0 +1,515 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-04T18:01:16.807Z",
+  "profile": {
+    "name": "Ghoummach Abdelilah",
+    "role": "Full Stack Developer",
+    "location": "Morocco (El Jadida)",
+    "email": "abdelilahghoummach21@gmail.com",
+    "phone": "+212 713 927 870"
+  },
+  "categories": {
+    "projects": [
+      {
+        "id": "frontend",
+        "label": {
+          "en": "Frontend",
+          "fr": "Frontend"
+        }
+      },
+      {
+        "id": "backend",
+        "label": {
+          "en": "Backend",
+          "fr": "Backend"
+        }
+      },
+      {
+        "id": "fullstack",
+        "label": {
+          "en": "Full Stack",
+          "fr": "Full Stack"
+        }
+      }
+    ],
+    "digitalCards": [
+      "Restaurant",
+      "Interior Design",
+      "Fashion",
+      "Technology",
+      "E-commerce",
+      "Shoes",
+      "Clothing"
+    ]
+  },
+  "projects": [
+    {
+      "id": "brahim-blankdigi-portfolio",
+      "title": {
+        "en": "Brahim BlankDigi Portfolio",
+        "fr": "Portfolio de Brahim BlankDigi"
+      },
+      "description": {
+        "en": "Personal portfolio website built with HTML, CSS and JavaScript.",
+        "fr": "Site portfolio personnel conçu en HTML, CSS et JavaScript."
+      },
+      "category": "frontend",
+      "categoryLabel": {
+        "en": "Frontend",
+        "fr": "Frontend"
+      },
+      "image": "images/brahim-blankdigi.png",
+      "imageAlt": {
+        "en": "Preview of the Brahim BlankDigi portfolio",
+        "fr": "Aperçu du portfolio de Brahim BlankDigi"
+      },
+      "technologies": [
+        "HTML",
+        "CSS",
+        "JavaScript"
+      ],
+      "liveUrl": "https://brahim.blankdigi.com",
+      "githubUrl": "",
+      "year": 2026,
+      "featured": true,
+      "published": true,
+      "order": 1,
+      "updatedAt": "2026-12-04T00:00:00.000Z"
+    },
+    {
+      "id": "cake-napoli",
+      "title": {
+        "en": "Cake Napoli",
+        "fr": "Cake Napoli"
+      },
+      "description": {
+        "en": "Modern and responsive cake and coffee shop website with elegant UI design.",
+        "fr": "Site web moderne et responsive pour une pâtisserie-café avec un design élégant."
+      },
+      "category": "frontend",
+      "categoryLabel": {
+        "en": "Restaurant Website",
+        "fr": "Site de pâtisserie"
+      },
+      "image": "images/cake-napoli.png",
+      "imageAlt": {
+        "en": "Cake Napoli website preview",
+        "fr": "Aperçu du site Cake Napoli"
+      },
+      "technologies": [
+        "React",
+        "Vite",
+        "CSS"
+      ],
+      "liveUrl": "https://cake-napoli-gh.vercel.app/",
+      "githubUrl": "",
+      "year": 2026,
+      "featured": true,
+      "published": true,
+      "order": 2,
+      "updatedAt": "2026-12-04T00:00:00.000Z"
+    },
+    {
+      "id": "cafe-napoli",
+      "title": {
+        "en": "Café Napoli",
+        "fr": "Café Napoli"
+      },
+      "description": {
+        "en": "Modern and responsive café restaurant website with elegant UI design.",
+        "fr": "Site web moderne et responsive pour un café-restaurant avec un design élégant."
+      },
+      "category": "frontend",
+      "categoryLabel": {
+        "en": "Restaurant Website",
+        "fr": "Site de restaurant"
+      },
+      "image": "images/cafe-napoli.png",
+      "imageAlt": {
+        "en": "Café Napoli website preview",
+        "fr": "Aperçu du site Café Napoli"
+      },
+      "technologies": [
+        "React",
+        "Vite",
+        "CSS"
+      ],
+      "liveUrl": "https://cafe-web-hazel.vercel.app/",
+      "githubUrl": "",
+      "year": 2026,
+      "featured": true,
+      "published": true,
+      "order": 3,
+      "updatedAt": "2026-12-04T00:00:00.000Z"
+    },
+    {
+      "id": "chakir-designer-portfolio",
+      "title": {
+        "en": "Personal Portfolio for Designer",
+        "fr": "Portfolio personnel pour designer"
+      },
+      "description": {
+        "en": "Design and development of a portfolio website in HTML, CSS and JavaScript.",
+        "fr": "Conception et développement d'un portfolio en HTML, CSS et JavaScript."
+      },
+      "category": "frontend",
+      "categoryLabel": {
+        "en": "Frontend",
+        "fr": "Frontend"
+      },
+      "image": "images/chakir.png",
+      "imageAlt": {
+        "en": "Preview of Chakir Abdelwahed's portfolio",
+        "fr": "Aperçu du portfolio de Chakir Abdelwahed"
+      },
+      "technologies": [
+        "HTML",
+        "CSS",
+        "JavaScript"
+      ],
+      "liveUrl": "https://chakir-abdelwahed.vercel.app/",
+      "githubUrl": "",
+      "year": 2025,
+      "featured": true,
+      "published": true,
+      "order": 4,
+      "updatedAt": "2026-12-04T00:00:00.000Z"
+    },
+    {
+      "id": "construction-project-portfolio",
+      "title": {
+        "en": "Construction Project Portfolio",
+        "fr": "Portfolio de projets de construction"
+      },
+      "description": {
+        "en": "Showcasing completed projects with detailed plans and real-time updates.",
+        "fr": "Présentation des projets réalisés avec des plans détaillés et des mises à jour."
+      },
+      "category": "frontend",
+      "categoryLabel": {
+        "en": "Frontend",
+        "fr": "Frontend"
+      },
+      "image": "images/construction.png",
+      "imageAlt": {
+        "en": "Construction project portfolio preview",
+        "fr": "Aperçu du portfolio de projets de construction"
+      },
+      "technologies": [
+        "React",
+        "CSS",
+        "EmailJS"
+      ],
+      "liveUrl": "https://constrction-project-ofyd.vercel.app/",
+      "githubUrl": "",
+      "year": 2024,
+      "featured": true,
+      "published": true,
+      "order": 5,
+      "updatedAt": "2026-12-04T00:00:00.000Z"
+    },
+    {
+      "id": "new-project",
+      "title": {
+        "en": "Mustapha Bendra",
+        "fr": "Mustapha Bendra"
+      },
+      "description": {
+        "en": "Design and development of a portfolio website in HTML, CSS and JavaScript.",
+        "fr": "Conception et développement d’un site web portfolio en HTML, CSS et JavaScript."
+      },
+      "category": "frontend",
+      "categoryLabel": {
+        "en": "Frontend",
+        "fr": "Frontend"
+      },
+      "image": "images/mustapha-portfolio.png",
+      "imageAlt": {
+        "en": "",
+        "fr": ""
+      },
+      "technologies": [
+        "HTML",
+        "CSS",
+        "JS"
+      ],
+      "liveUrl": "https://mustaphabendra-two.vercel.app/",
+      "githubUrl": "",
+      "year": 2026,
+      "featured": false,
+      "published": true,
+      "order": 6,
+      "updatedAt": "2026-12-04T18:01:16.722Z"
+    }
+  ],
+  "digitalCards": [
+    {
+      "id": "afrah-salim",
+      "clientName": "Afrah Salim",
+      "businessName": "",
+      "description": {
+        "en": "Digital business card",
+        "fr": "Carte de visite numérique"
+      },
+      "category": "Restaurant",
+      "image": "images/afrah-salim-.png",
+      "imageAlt": {
+        "en": "Afrah Salim digital card preview",
+        "fr": "Aperçu de la carte digitale d'Afrah Salim"
+      },
+      "liveUrl": "https://afrah-salim-eljadida.vercel.app",
+      "technologies": [
+        "HTML",
+        "CSS",
+        "JavaScript"
+      ],
+      "published": true,
+      "order": 2,
+      "updatedAt": "2026-12-04T00:00:00.000Z"
+    },
+    {
+      "id": "detameb",
+      "clientName": "Detameb",
+      "businessName": "",
+      "description": {
+        "en": "Digital business card",
+        "fr": "Carte de visite numérique"
+      },
+      "category": "Technology",
+      "image": "images/detameb.png",
+      "imageAlt": {
+        "en": "Detameb digital card preview",
+        "fr": "Aperçu de la carte digitale de Detameb"
+      },
+      "liveUrl": "https://detameb.vercel.app/",
+      "technologies": [
+        "HTML",
+        "CSS",
+        "JavaScript"
+      ],
+      "published": true,
+      "order": 3,
+      "updatedAt": "2026-12-04T00:00:00.000Z"
+    },
+    {
+      "id": "kattan-interiors",
+      "clientName": "Kattan Interiors",
+      "businessName": "",
+      "description": {
+        "en": "Digital business card",
+        "fr": "Carte de visite numérique"
+      },
+      "category": "Interior Design",
+      "image": "images/kattan.png",
+      "imageAlt": {
+        "en": "Kattan Interiors digital card preview",
+        "fr": "Aperçu de la carte digitale de Kattan Interiors"
+      },
+      "liveUrl": "https://kattan-interiors.vercel.app",
+      "technologies": [
+        "HTML",
+        "CSS",
+        "JavaScript"
+      ],
+      "published": true,
+      "order": 4,
+      "updatedAt": "2026-12-04T00:00:00.000Z"
+    },
+    {
+      "id": "blankdigi",
+      "clientName": "BlankDigi",
+      "businessName": "",
+      "description": {
+        "en": "Digital business card",
+        "fr": "Carte de visite numérique"
+      },
+      "category": "Technology",
+      "image": "images/card-blakdigi.png",
+      "imageAlt": {
+        "en": "BlankDigi digital card preview",
+        "fr": "Aperçu de la carte digitale de BlankDigi"
+      },
+      "liveUrl": "https://links.blankdigi.com",
+      "technologies": [
+        "HTML",
+        "CSS",
+        "JavaScript"
+      ],
+      "published": true,
+      "order": 5,
+      "updatedAt": "2026-12-04T00:00:00.000Z"
+    },
+    {
+      "id": "follovida",
+      "clientName": "Follovida",
+      "businessName": "",
+      "description": {
+        "en": "Digital business card",
+        "fr": "Carte de visite numérique"
+      },
+      "category": "Restaurant",
+      "image": "images/card-follovida.png",
+      "imageAlt": {
+        "en": "Follovida digital card preview",
+        "fr": "Aperçu de la carte digitale de Follovida"
+      },
+      "liveUrl": "https://links.follovida.com",
+      "technologies": [
+        "HTML",
+        "CSS",
+        "JavaScript"
+      ],
+      "published": true,
+      "order": 6,
+      "updatedAt": "2026-12-04T00:00:00.000Z"
+    },
+    {
+      "id": "baakili-ameublement",
+      "clientName": "Baakili Ameublement",
+      "businessName": "",
+      "description": {
+        "en": "Furniture store digital card",
+        "fr": "Carte digitale de magasin de meubles"
+      },
+      "category": "Interior Design",
+      "image": "images/card-baakili.png",
+      "imageAlt": {
+        "en": "Baakili Ameublement digital card preview",
+        "fr": "Aperçu de la carte digitale de Baakili Ameublement"
+      },
+      "liveUrl": "https://baakili-ammeublement-home.vercel.app/",
+      "technologies": [
+        "HTML",
+        "CSS",
+        "JavaScript"
+      ],
+      "published": true,
+      "order": 7,
+      "updatedAt": "2026-12-04T00:00:00.000Z"
+    },
+    {
+      "id": "naccer-tech",
+      "clientName": "Naccer Tech",
+      "businessName": "",
+      "description": {
+        "en": "Technology company digital card",
+        "fr": "Carte digitale d'entreprise technologique"
+      },
+      "category": "Technology",
+      "image": "images/card-naccer.png",
+      "imageAlt": {
+        "en": "Naccer Tech digital card preview",
+        "fr": "Aperçu de la carte digitale de Naccer Tech"
+      },
+      "liveUrl": "https://naccer-tech.vercel.app/",
+      "technologies": [
+        "HTML",
+        "CSS",
+        "JavaScript"
+      ],
+      "published": true,
+      "order": 8,
+      "updatedAt": "2026-12-04T00:00:00.000Z"
+    },
+    {
+      "id": "twins-cat24",
+      "clientName": "Twins Cat24",
+      "businessName": "",
+      "description": {
+        "en": "E-commerce digital card",
+        "fr": "Carte digitale e-commerce"
+      },
+      "category": "E-commerce",
+      "image": "images/card-twins.png",
+      "imageAlt": {
+        "en": "Twins Cat24 digital card preview",
+        "fr": "Aperçu de la carte digitale de Twins Cat24"
+      },
+      "liveUrl": "https://twins-cat24.vercel.app/",
+      "technologies": [
+        "HTML",
+        "CSS",
+        "JavaScript"
+      ],
+      "published": true,
+      "order": 9,
+      "updatedAt": "2026-12-04T00:00:00.000Z"
+    },
+    {
+      "id": "lamkhiar-shoes",
+      "clientName": "LAMKHIAR SHOES",
+      "businessName": "",
+      "description": {
+        "en": "Shoe store digital card · Azemmour",
+        "fr": "Carte digitale de magasin de chaussures · Azemmour"
+      },
+      "category": "Shoes",
+      "image": "images/card-lamkhiar.png",
+      "imageAlt": {
+        "en": "LAMKHIAR SHOES digital card preview",
+        "fr": "Aperçu de la carte digitale LAMKHIAR SHOES"
+      },
+      "liveUrl": "https://lmkhiar-shoes.vercel.app/",
+      "technologies": [
+        "HTML",
+        "CSS",
+        "JavaScript"
+      ],
+      "published": true,
+      "order": 10,
+      "updatedAt": "2026-12-04T00:00:00.000Z"
+    },
+    {
+      "id": "othman-khadim",
+      "clientName": "Othman Khadim",
+      "businessName": "",
+      "description": {
+        "en": "Clothing and fashion digital card · Azemmour",
+        "fr": "Carte digitale mode et vêtements · Azemmour"
+      },
+      "category": "Clothing",
+      "image": "images/card-doukala.png",
+      "imageAlt": {
+        "en": "Othman Khadim digital card preview",
+        "fr": "Aperçu de la carte digitale d'Othman Khadim"
+      },
+      "liveUrl": "https://doukala-shop.vercel.app/",
+      "technologies": [
+        "HTML",
+        "CSS",
+        "JavaScript"
+      ],
+      "published": true,
+      "order": 11,
+      "updatedAt": "2026-12-04T00:00:00.000Z"
+    },
+    {
+      "id": "Mustapha-Bendra",
+      "clientName": "Mustapha Bendra",
+      "businessName": "Candidat PFE 2027",
+      "description": {
+        "en": "Digital business card",
+        "fr": "Carte de visite numérique"
+      },
+      "category": "stage PFE",
+      "image": "images/mustapha-card.png",
+      "imageAlt": {
+        "en": "",
+        "fr": ""
+      },
+      "liveUrl": "https://mustapha-bendra.vercel.app/",
+      "technologies": [
+        "HTML",
+        "CSS",
+        "JS"
+      ],
+      "published": true,
+      "order": 1,
+      "updatedAt": "2026-12-04T18:00:36.123Z",
+      "title": {
+        "en": "",
+        "fr": ""
+      }
+    }
+  ]
+}

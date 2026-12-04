@@ -3,1040 +3,659 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ghoummach Abdelilah | Full Stack Developer</title>
-    
-    <!-- SEO Meta -->
-    <meta name="description" content="I'm Ghoummach Abdelilah, a full-stack freelance developer specializing in C++, Python, PHP, Laravel, React, Next.js, and modern web technologies.">
-    <meta name="keywords" content="Ghoummach Abdelilah, freelance developer, full stack developer, C++, Python, PHP, Laravel, React, Next.js">
-    <meta name="author" content="Ghoummach Abdelilah">
-    
-    <!-- Open Graph -->
-    <meta property="og:title" content="Ghoummach Abdelilah – Full Stack Developer">
-    <meta property="og:description" content="Full-stack developer with expertise in C++, Python, PHP, Laravel, React, and modern web technologies.">
-    <meta property="og:image" content="profile.png">
-    <meta property="og:type" content="website">
-    
-    <!-- Fonts -->
-    <script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+    <title>Ghoummach Abdelilah | Full-Stack Developer in Morocco</title>
 
+    <!-- Search and sharing metadata -->
+    <meta name="description" content="Ghoummach Abdelilah is a full-stack web developer and freelancer in El Jadida, Morocco, building websites and applications with Laravel, React, JavaScript, and PHP.">
+    <meta name="author" content="Ghoummach Abdelilah">
+    <meta name="robots" content="index,follow,max-image-preview:large">
+    <meta name="theme-color" content="#1E2329">
+    <link rel="canonical" href="https://ghoummach-abdelilah-1ufx.vercel.app/">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Ghoummach Abdelilah | Full-Stack Developer">
+    <meta property="og:description" content="Full-stack web developer and freelancer in El Jadida, Morocco. Explore web projects, skills, and digital business cards.">
+    <meta property="og:image" content="https://ghoummach-abdelilah-1ufx.vercel.app/images/pic2.png">
+    <meta property="og:image:alt" content="Portrait of Ghoummach Abdelilah, full-stack developer">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://ghoummach-abdelilah-1ufx.vercel.app/">
+    <meta property="og:site_name" content="Ghoummach Abdelilah Portfolio">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:locale:alternate" content="fr_FR">
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Ghoummach Abdelilah | Full-Stack Developer">
+    <meta name="twitter:description" content="Full-stack web developer and freelancer in El Jadida, Morocco. Explore web projects and digital business cards.">
+    <meta name="twitter:image" content="https://ghoummach-abdelilah-1ufx.vercel.app/images/pic2.png">
+    <meta name="twitter:image:alt" content="Portrait of Ghoummach Abdelilah, full-stack developer">
+
+    <!-- Profile structured data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "ProfilePage",
+      "url": "https://ghoummach-abdelilah-1ufx.vercel.app/",
+      "name": "Ghoummach Abdelilah | Full-Stack Developer in Morocco",
+      "mainEntity": {
+        "@type": "Person",
+        "@id": "https://ghoummach-abdelilah-1ufx.vercel.app/#person",
+        "name": "Ghoummach Abdelilah",
+        "jobTitle": "Full-stack web developer and freelancer",
+        "description": "Full-stack web developer in El Jadida, Morocco, building websites and applications with Laravel, React, JavaScript, and PHP.",
+        "url": "https://ghoummach-abdelilah-1ufx.vercel.app/",
+        "image": "https://ghoummach-abdelilah-1ufx.vercel.app/images/pic2.png",
+        "sameAs": [
+          "https://github.com/ABDELILAH-GH",
+          "https://www.linkedin.com/in/abdelilah-ghoummach-312091337/",
+          "https://www.instagram.com/abdelilah.ghoummach/"
+        ],
+        "knowsAbout": ["Web development", "Laravel", "PHP", "React", "JavaScript", "Python", "C++"]
+      }
+    }
+    </script>
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+
+    <!-- Fonts & Icons -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" referrerpolicy="no-referrer">
+
+    <!-- EmailJS (defer, non bloquant) -->
+    <script defer src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <!-- Preloader Portfolio -->
-<div id="preloader">
-    <div class="preloader-inner">
-        <div class="preloader-logo">GH</div>
-        <div class="preloader-spinner"></div>
-        <p class="preloader-text">Loading portfolio ...</p>
+
+    <!-- Skip link (1er élément interactif) -->
+    <a href="#main-content" class="skip-link">Aller au contenu principal</a>
+
+    <!-- Preloader -->
+    <div id="preloader" aria-hidden="true">
+        <div class="preloader-inner">
+            <div class="preloader-logo">GH</div>
+            <div class="preloader-spinner" aria-hidden="true"></div>
+            <p class="preloader-text">Loading portfolio ...</p>
+        </div>
     </div>
-</div>
-    <!-- Animated Background Elements -->
-    <div class="bg-elements">
+
+    <!-- Animated Background Elements (décoratif) -->
+    <div class="bg-elements" aria-hidden="true">
         <div class="circle circle-1"></div>
         <div class="circle circle-2"></div>
         <div class="circle circle-3"></div>
     </div>
-    
+
     <!-- Language Switcher -->
-    <div class="language-switcher">
-        <button class="lang-btn active" data-lang="en">EN</button>
-        <button class="lang-btn" data-lang="fr">FR</button>
+    <div class="language-switcher" role="group" aria-label="Language selector / Sélecteur de langue">
+        <button type="button" class="lang-btn active" data-lang="en" aria-pressed="true" aria-label="Switch to English">EN</button>
+        <button type="button" class="lang-btn" data-lang="fr" aria-pressed="false" aria-label="Passer en français">FR</button>
     </div>
-    
+
     <!-- Navigation -->
     <header class="header">
         <div class="container">
-            <div class="logo">
-                <h1>Ghoummach <span> Abdelilah</span></h1>
+            <a href="#home" class="logo" aria-label="Ghoummach Abdelilah - Accueil">
+                <p class="logo-title">Ghoummach <span>Abdelilah</span></p>
                 <p class="tagline" data-i18n="tagline">Full Stack Developer & Freelancer</p>
-            </div>
-<nav class="nav">
-    <ul class="nav-list">
-        <li><a href="#home" class="nav-link active"><span data-i18n="nav_home">Home</span></a></li>
-        <li><a href="#about" class="nav-link"><span data-i18n="nav_about">About</span></a></li>
-        <li><a href="#skills" class="nav-link"><span data-i18n="nav_skills">Skills</span></a></li>
-        <li><a href="#portfolio" class="nav-link"><span data-i18n="nav_projects">Projects</span></a></li>
-        <!-- NOUVEAU LIEN ICI -->
-        <li><a href="#digital-cards" class="nav-link"><span data-i18n="nav_cards">Digital Cards</span></a></li>
-        <li><a href="#contact" class="nav-link"><span data-i18n="nav_contact">Contact</span></a></li>
-    </ul>
-    <div class="hamburger">
-        <span class="bar"></span>
-        <span class="bar"></span>
-        <span class="bar"></span>
-    </div>
-</nav>
+            </a>
+            <nav class="nav" aria-label="Navigation principale">
+                <ul class="nav-list" id="nav-list" aria-hidden="true">
+                    <li><a href="#home" class="nav-link active" aria-current="page"><span data-i18n="nav_home">Home</span></a></li>
+                    <li><a href="#about" class="nav-link"><span data-i18n="nav_about">About</span></a></li>
+                    <li><a href="#skills" class="nav-link"><span data-i18n="nav_skills">Skills</span></a></li>
+                    <li><a href="#portfolio" class="nav-link"><span data-i18n="nav_projects">Projects</span></a></li>
+                    <li><a href="#digital-cards" class="nav-link"><span data-i18n="nav_cards">Digital Cards</span></a></li>
+                    <li><a href="#contact" class="nav-link"><span data-i18n="nav_contact">Contact</span></a></li>
+                </ul>
+                <button type="button" class="hamburger" aria-expanded="false" aria-controls="nav-list" aria-label="Ouvrir le menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </nav>
         </div>
     </header>
 
-    <!-- Hero Section -->
-    <section id="home" class="hero">
-        <div class="hero-overlay"></div>
-        <div class="container">
-            <div class="hero-content">
-                <div class="hero-text">
-                    <h4 class="pre-title fade-in" data-i18n="hero_pretitle">Full Stack Developer</h4>
-                    <h1 class="hero-title">
-                        <span class="title-line"><span class="word" data-i18n="hero_title1">Building</span> <span class="word" data-i18n="hero_title2">Digital</span></span>
-                        <span class="title-line"><span class="word" data-i18n="hero_title3">Solutions</span> <span class="word" data-i18n="hero_title4">with</span></span>
-                        <span class="title-line"><span class="word" data-i18n="hero_title5">Code</span> <span class="word">&</span> <span class="word" data-i18n="hero_title6">Creativity</span></span>
-                    </h1>
-                    <p class="hero-subtitle fade-in" data-i18n="hero_subtitle">I specialize in building modern and responsive websites using HTML, CSS, JavaScript, Laravel, and React.</p>
-                    <div class="hero-buttons fade-in">
-    <a href="#" id="downloadCV" class="btn btn-primary magnetic">
-        <span class="btn-text" data-i18n="download_cv">Download My CV</span>
-        <span class="btn-icon"><i class="fas fa-download"></i></span>
-    </a>
+    <!-- CONTENU PRINCIPAL -->
+    <main id="main-content" tabindex="-1">
 
-    <!-- NOUVEAU BOUTON ICI -->
-    <a href="#digital-cards" class="btn btn-outline magnetic">
-        <span class="btn-text" data-i18n="view_cards">Digital Cards</span>
-        <span class="btn-icon"><i class="fas fa-id-card"></i></span>
-    </a>
-    <a href="#contact" class="btn btn-secondary magnetic">
-        <span class="btn-text" data-i18n="contact_me">Contact Me</span>
-        <span class="btn-icon"><i class="fas fa-paper-plane"></i></span>
-    </a>
-</div>
-                </div>
-                <!-- Profile Picture -->
-                <div class="profile-pic">
-                    <div class="pic-frame">
-                        <img src="images/pic2.png" alt="Ghoummach Abdelilah" class="profile-image">
-                        <div class="decorative-shape shape-1"></div>
-                        <div class="decorative-shape shape-2"></div>
-                        <div class="experience-badge">
-                            <div class="inner-badge">
-                                <span class="years">3+</span>
-                                <span class="label" data-i18n="years_exp">Years Experience</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-        <div class="scroll-indicator">
-            <div class="mouse">
-                <div class="wheel"></div>
-            </div>
-            <span data-i18n="scroll_down">Scroll Down</span>
-        </div>
-    </section>
+        <!-- HERO -->
+        <section id="home" class="hero" aria-labelledby="hero-title">
+            <!-- Canvas pour l'effet ripple -->
+            <canvas id="ripple-canvas" aria-hidden="true"></canvas>
 
-    <!-- Tech Stack Marquee -->
-    <div class="client-marquee">
-        <div class="marquee-inner">
-            <div class="marquee-item">C++</div>
-            <div class="marquee-item">Python</div>
-            <div class="marquee-item">PHP</div>
-            <div class="marquee-item">JavaScript ES2023</div>
-            <div class="marquee-item">Laravel</div>
-            <div class="marquee-item">React</div>
-            <div class="marquee-item">Next.js</div>
-            <div class="marquee-item">Express.js</div>
-            <div class="marquee-item">MySQL</div>
-            <div class="marquee-item">MongoDB</div>
-            <div class="marquee-item">Git</div>
-            <div class="marquee-item">GitHub</div>
-        </div>
-    </div>
+            <div class="hero-overlay" aria-hidden="true"></div>
+            <div class="container">
+                <div class="hero-content">
+                    <div class="hero-text">
+                        <p class="pre-title fade-in" data-i18n="hero_pretitle">Full Stack Developer</p>
+                        <h1 class="hero-title" id="hero-title">
+                            <span class="title-line">
+                                <span class="word" data-i18n="hero_title1">Building</span>
+                                <span class="word" data-i18n="hero_title2">Digital</span>
+                            </span>
+                            <span class="title-line">
+                                <span class="word" data-i18n="hero_title3">Solutions</span>
+                                <span class="word" data-i18n="hero_title4">with</span>
+                            </span>
+                            <span class="title-line">
+                                <span class="word" data-i18n="hero_title5">Code</span>
+                                <span class="word">&</span>
+                                <span class="word" data-i18n="hero_title6">Creativity</span>
+                            </span>
+                        </h1>
+                        <p class="hero-subtitle fade-in" data-i18n="hero_subtitle">I specialize in building modern and responsive websites using HTML, CSS, JavaScript, Laravel, and React.</p>
+                        <div class="hero-buttons fade-in">
+                            <a href="#" id="downloadCV" class="btn btn-primary magnetic" download>
+                                <span class="btn-text" data-i18n="download_cv">Download My CV</span>
+                                <span class="btn-icon" aria-hidden="true"><i class="fas fa-download"></i></span>
+                            </a>
+                            <a href="#digital-cards" class="btn btn-outline magnetic">
+                                <span class="btn-text" data-i18n="view_cards">Digital Cards</span>
+                                <span class="btn-icon" aria-hidden="true"><i class="fas fa-id-card"></i></span>
+                            </a>
+                            <a href="#contact" class="btn btn-secondary magnetic">
+                                <span class="btn-text" data-i18n="contact_me">Contact Me</span>
+                                <span class="btn-icon" aria-hidden="true"><i class="fas fa-paper-plane"></i></span>
+                            </a>
+                        </div>
+                    </div>
 
-    <!-- About Section -->
-    <section id="about" class="about section">
-        <div class="container">
-            <div class="section-header">
-                <h4 class="section-subtitle fade-in" data-i18n="about_subtitle">Get to Know Me</h4>
-                <h2 class="section-title fade-in"><span data-i18n="about_title1">About</span> <span data-i18n="about_title2">Me</span></h2>
-                <div class="section-divider fade-in"></div>
-            </div>
-            <div class="about-content">
-                <div class="about-text fade-in">
-                    <p class="about-intro" data-i18n="about_intro">I'm a passionate full-stack developer with 3+ years of experience crafting robust web applications.</p>
-                    <p class="about-bio" data-i18n="about_bio">My journey in programming started with C++, and I've since expanded my expertise to include modern web technologies. I specialize in both backend (PHP/Laravel, Python, Express.js) and frontend (React, Next.js) development, allowing me to build complete, scalable solutions for my clients.</p>
-                    
-                    <div class="personal-info">
-                        <div class="info-card">
-                            <h3><i class="fas fa-code"></i> <span data-i18n="personal_details">Personal Details</span></h3>
-                            <ul>
-                                <li>
-                                    <span class="info-label" data-i18n="full_name">Full Name:</span>
-                                    <span class="info-value">Ghoummach Abdelilah</span>
-                                </li>
-                                <li>
-                                    <span class="info-label" data-i18n="email">Email:</span>
-                                    <span class="info-value">abdelilahghoummach21@gmail.com</span>
-                                </li>
-                                <li>
-                                    <span class="info-label" data-i18n="phone">Phone:</span>
-                                    <span class="info-value">+212 713 927 870</span>
-                                </li>
-                                <li>
-                                    <span class="info-label" data-i18n="location">Location:</span>
-                                    <span class="info-value" data-i18n="location_value">Morocco (El jadida)</span>
-                                </li>
-                            </ul>
-                        </div>
-                        
-                        <div class="awards-card">
-                            <h3><i class="fas fa-trophy"></i> <span data-i18n="achievements">Achievements</span></h3>
-                            <ul>
-                                <li data-i18n="achievement1">5+ Projects Completed</li>
-                                <li data-i18n="achievement2">1+ Happy Clients</li>
-                                <li data-i18n="achievement3">Full Stack Certification</li>
-                                <li data-i18n="achievement4">Open Source Contributor</li>
-                            </ul>
-                        </div>
-                    </div>
-                </div>
-                <div class="about-image fade-in">
-                    <div class="image-container">
-                        <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1172&q=80" alt="Coding Setup" class="about-img">
-                        <div class="quote-box">
-                            <p data-i18n="quote_text">"Code is like humor. When you have to explain it, it's bad."</p>
-                            <span class="quote-author">— Cory House</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
+                    <div class="profile-pic">
+    <div class="pic-frame">
+        <!-- Barre de titre : pseudo-éléments CSS génèrent les boutons -->
 
-    <!-- Skills Section -->
-    <section id="skills" class="skills section">
-        <div class="container">
-            <div class="section-header">
-                <h4 class="section-subtitle fade-in" data-i18n="skills_subtitle">What I Offer</h4>
-                <h2 class="section-title fade-in"><span data-i18n="skills_title1">Technical</span> <span data-i18n="skills_title2">Skills</span></h2>
-                <div class="section-divider fade-in"></div>
-            </div>
-            <div class="skills-grid">
-                <!-- Programming Languages -->
-                <div class="skill-category fade-in">
-                    <div class="skill-header">
-                        <i class="fas fa-code"></i>
-                        <h3 data-i18n="prog_languages">Programming Languages</h3>
-                    </div>
-                    <div class="skill-meter">
-                        <div class="skill-item">
-                            <div class="skill-info">
-                                <span>C++</span>
-                                <span>90%</span>
-                            </div>
-                            <div class="meter">
-                                <div class="progress" style="width: 90%"></div>
-                            </div>
-                        </div>
-                        <div class="skill-item">
-                            <div class="skill-info">
-                                <span>Python</span>
-                                <span>85%</span>
-                            </div>
-                            <div class="meter">
-                                <div class="progress" style="width: 85%"></div>
-                            </div>
-                        </div>
-                        <div class="skill-item">
-                            <div class="skill-info">
-                                <span>PHP</span>
-                                <span>88%</span>
-                            </div>
-                            <div class="meter">
-                                <div class="progress" style="width: 88%"></div>
-                            </div>
-                        </div>
-                        <div class="skill-item">
-                            <div class="skill-info">
-                                <span>JavaScript (ES2023)</span>
-                                <span>92%</span>
-                            </div>
-                            <div class="meter">
-                                <div class="progress" style="width: 92%"></div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                
-                <!-- Frontend Skills -->
-                <div class="skill-category fade-in">
-                    <div class="skill-header">
-                        <i class="fas fa-paint-brush"></i>
-                        <h3 data-i18n="frontend">Frontend</h3>
-                    </div>
-                    <ul class="skill-list creative">
-                        <li>
-                            <span class="skill-name">React</span>
-                            <div class="skill-dots">
-                                <span class="dot active"></span>
-                                <span class="dot active"></span>
-                                <span class="dot active"></span>
-                                <span class="dot active"></span>
-                                <span class="dot active"></span>
-                            </div>
-                        </li>
-                        <li>
-                            <span class="skill-name">Next.js</span>
-                            <div class="skill-dots">
-                                <span class="dot active"></span>
-                                <span class="dot active"></span>
-                                <span class="dot active"></span>
-                                <span class="dot active"></span>
-                                <span class="dot"></span>
-                            </div>
-                        </li>
-                        <li>
-                            <span class="skill-name">Bootstrap</span>
-                            <div class="skill-dots">
-                                <span class="dot active"></span>
-                                <span class="dot active"></span>
-                                <span class="dot active"></span>
-                                <span class="dot active"></span>
-                                <span class="dot active"></span>
-                            </div>
-                        </li>
-                        <li>
-                            <span class="skill-name">HTML5/CSS3</span>
-                            <div class="skill-dots">
-                                <span class="dot active"></span>
-                                <span class="dot active"></span>
-                                <span class="dot active"></span>
-                                <span class="dot active"></span>
-                                <span class="dot active"></span>
-                            </div>
-                        </li>
-                    </ul>
-                </div>
-                
-                <!-- Backend & Frameworks -->
-                <div class="skill-category fade-in">
-                    <div class="skill-header">
-                        <i class="fas fa-server"></i>
-                        <h3 data-i18n="backend">Backend & Frameworks</h3>
-                    </div>
-                    <ul class="skill-list creative">
-                        <li>
-                            <span class="skill-name">Laravel</span>
-                            <div class="skill-dots">
-                                <span class="dot active"></span>
-                                <span class="dot active"></span>
-                                <span class="dot active"></span>
-                                <span class="dot active"></span>
-                                <span class="dot"></span>
-                            </div>
-                        </li>
-                        <li>
-                            <span class="skill-name">Express.js</span>
-                            <div class="skill-dots">
-                                <span class="dot active"></span>
-                                <span class="dot active"></span>
-                                <span class="dot active"></span>
-                                <span class="dot active"></span>
-                                <span class="dot"></span>
-                            </div>
-                        </li>
-                    </ul>
-                    
-                    <div class="additional-skills" style="margin-top: 30px;">
-                        <h4 data-i18n="databases">Databases:</h4>
-                        <div class="skill-tags">
-                            <span class="tag">MySQL</span>
-                            <span class="tag">MongoDB</span>
-                        </div>
-                    </div>
-                </div>
-                
-                <!-- Tools & Languages -->
-                <div class="skill-category fade-in">
-                    <div class="skill-header">
-                        <i class="fas fa-tools"></i>
-                        <h3 data-i18n="tools">Tools & Version Control</h3>
-                    </div>
-                    <ul class="skill-list creative">
-                        <li>
-                            <span class="skill-name">Git</span>
-                            <div class="skill-dots">
-                                <span class="dot active"></span>
-                                <span class="dot active"></span>
-                                <span class="dot active"></span>
-                                <span class="dot active"></span>
-                                <span class="dot active"></span>
-                            </div>
-                        </li>
-                        <li>
-                            <span class="skill-name">GitHub</span>
-                            <div class="skill-dots">
-                                <span class="dot active"></span>
-                                <span class="dot active"></span>
-                                <span class="dot active"></span>
-                                <span class="dot active"></span>
-                                <span class="dot active"></span>
-                            </div>
-                        </li>
-                    </ul>
-                    
-                    <div class="language-skills" style="margin-top: 30px;">
-                        <h4 data-i18n="spoken_languages">Languages:</h4>
-                        <div class="language-item">
-                            <div class="language-info">
-                                <span data-i18n="arabic">Arabic</span>
-                                <span data-i18n="native">Native</span>
-                            </div>
-                            <div class="language-bar">
-                                <div class="fill" style="width: 100%"></div>
-                            </div>
-                        </div>
-                        <div class="language-item">
-                            <div class="language-info">
-                                <span data-i18n="french">French</span>
-                                <span data-i18n="fluent">Fluent</span>
-                            </div>
-                            <div class="language-bar">
-                                <div class="fill" style="width: 85%"></div>
-                            </div>
-                        </div>
-                        <div class="language-item">
-                            <div class="language-info">
-                                <span data-i18n="english">English</span>
-                                <span data-i18n="professional">Professional</span>
-                            </div>
-                            <div class="language-bar">
-                                <div class="fill" style="width: 80%"></div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
+        <!-- Wrapper de l'image (pour le border-radius et le clipping) -->
+        <div class="profile-image-wrapper">
+            <img src="images/pic2.png"
+                 alt="Portrait de Ghoummach Abdelilah"
+                 class="profile-image"
+                 width="360"
+                 height="400"
+                 loading="eager">
 
-    <!-- Projects Section -->
-    <section id="portfolio" class="portfolio section">
-        <div class="container">
-            <div class="section-header">
-                <h4 class="section-subtitle fade-in" data-i18n="portfolio_subtitle">Recent Work</h4>
-                <h2 class="section-title fade-in"><span data-i18n="portfolio_title1">Featured</span> <span data-i18n="portfolio_title2">Projects</span></h2>
-                <div class="section-divider fade-in"></div>
-                <p class="section-description fade-in" data-i18n="portfolio_desc">A selection of my most impactful projects built with modern technologies.</p>
-            </div>
-            <div class="portfolio-filter fade-in">
-                <button class="filter-btn active" data-filter="all" data-i18n="all_projects">All Projects</button>
-                <button class="filter-btn" data-filter="frontend" data-i18n="filter_frontend">Frontend</button>
-                <button class="filter-btn" data-filter="backend" data-i18n="filter_backend">Backend</button>
-                <button class="filter-btn" data-filter="fullstack" data-i18n="filter_fullstack">Full Stack</button>
-            </div>
-            <div class="portfolio-grid">
-                <!-- Project 1 -->
-                 <!-- Brahim BlankDigi - Portfolio Website -->
-<div class="project-card fade-in" data-category="frontend">
-    <div class="project-image">
-        <img src="images/brahim-blankdigi.png" alt="Brahim BlankDigi Portfolio">
-        <div class="project-overlay">
-            <div class="overlay-content">
-                <h3 data-i18n="project_brahim_title">Brahim BlankDigi Portfolio</h3>
-                <p data-i18n="project_brahim_desc">Personal portfolio website built with HTML, CSS and JavaScript to showcase digital services and projects.</p>
-                <a href="https://brahim.blankdigi.com" target="_blank" class="view-btn" data-i18n="view_details">View Details</a>
-            </div>
         </div>
-    </div>
-    <div class="project-info">
-        <div class="project-meta">
-            <span class="project-category" data-i18n="category_frontend">Frontend</span>
-            <span class="project-year">2026</span>
-        </div>
-        <h3 data-i18n="project_brahim_title">Brahim BlankDigi Portfolio</h3>
-        <div class="project-tags">
-            <span>HTML</span>
-            <span>CSS</span>
-            <span>JavaScript</span>
-        </div>
+
+        <!-- Prompt du terminal en bas -->
+        <div class="terminal-prompt" aria-hidden="true"></div>
     </div>
 </div>
-                 <!-- Project : Cake Napoli -->
-<div class="project-card fade-in" data-category="restaurant">
-    <div class="project-image">
-        <img src="images/cake-napoli.png" alt="Cake Napoli">
-        <div class="project-overlay">
-            <div class="overlay-content">
-                <h3>Cake Napoli</h3>
-                <p>Modern and responsive cake & coffee shop website with elegant UI design</p>
-                <a href="https://cake-napoli-gh.vercel.app/" target="_blank" class="view-btn">
-                    Visit Website
-                </a>
+                </div>
             </div>
-        </div>
-    </div>
-    <div class="project-info">
-        <div class="project-meta">
-            <span class="project-category">Restaurant Website</span>
-            <span class="project-year">2026</span>
-        </div>
-        <h3>Cake Napoli</h3>
-        <div class="project-tags">
-            <span>React</span>
-            <span>Vite</span>
-            <span>CSS</span>
-        </div>
-    </div>
-</div>
-<div class="project-card fade-in" data-category="restaurant">
-    <div class="project-image">
-        <img src="./images/cafe-napoli.png" alt="Café Napoli Website">
-
-        <div class="project-overlay">
-            <div class="overlay-content">
-                <h3>Café Napoli</h3>
-                <p>Modern and responsive café restaurant website with elegant UI design</p>
-
-                <a href="https://cafe-web-hazel.vercel.app/" target="_blank" class="view-btn">
-                    Visit Website
-                </a>
+            <div class="scroll-indicator" aria-hidden="true">
+                <div class="mouse"><div class="wheel"></div></div>
+                <span data-i18n="scroll_down">Scroll Down</span>
             </div>
-        </div>
-    </div>
+        </section>
 
-    <div class="project-info">
-        <div class="project-meta">
-            <span class="project-category">Restaurant Website</span>
-            <span class="project-year">2026</span>
-        </div>
+        <!-- ABOUT -->
+        <section id="about" class="about section" aria-labelledby="about-title">
+            <div class="container">
+                <header class="section-header">
+                    <p class="section-subtitle fade-in" data-i18n="about_subtitle">Get to Know Me</p>
+                    <h2 class="section-title fade-in" id="about-title">
+                        <span data-i18n="about_title1">About</span>
+                        <span data-i18n="about_title2">Me</span>
+                    </h2>
+                    <div class="section-divider fade-in" aria-hidden="true"></div>
+                </header>
 
-        <h3>Café Napoli</h3>
+                <div class="about-content">
+                    <div class="about-text fade-in">
+                        <p class="about-intro" data-i18n="about_intro">I'm a passionate full-stack developer with 3+ years of experience crafting robust web applications.</p>
+                        <p class="about-bio" data-i18n="about_bio">My journey in programming started with C++, and I've since expanded my expertise to include modern web technologies. I specialize in both backend (PHP/Laravel, Python, Express.js) and frontend (React, Next.js) development, allowing me to build complete, scalable solutions for my clients.</p>
 
-        <div class="project-tags">
-            <span>React</span>
-            <span>Vite</span>
-            <span>CSS</span>
-        </div>
-    </div>
-</div>
+                        <div class="personal-info">
+                            <div class="info-card">
+                                <h3><i class="fas fa-code" aria-hidden="true"></i> <span data-i18n="personal_details">Personal Details</span></h3>
+                                <ul>
+                                    <li>
+                                        <span class="info-label" data-i18n="full_name">Full Name:</span>
+                                        <span class="info-value">Ghoummach Abdelilah</span>
+                                    </li>
+                                    <li>
+                                        <span class="info-label" data-i18n="email">Email:</span>
+                                        <span class="info-value">abdelilahghoummach21@gmail.com</span>
+                                    </li>
+                                    <li>
+                                        <span class="info-label" data-i18n="phone">Phone:</span>
+                                        <span class="info-value">+212 713 927 870</span>
+                                    </li>
+                                    <li>
+                                        <span class="info-label" data-i18n="location">Location:</span>
+                                        <span class="info-value" data-i18n="location_value">Morocco (El Jadida)</span>
+                                    </li>
+                                </ul>
+                            </div>
 
-<!-- project 2 -->
-                <div class="project-card fade-in" data-category="frontend">
-                    <div class="project-image">
-                        <img src="images/chakir.png" alt="E-Learning Platform">
-                        <div class="project-overlay">
-                            <div class="overlay-content">
-                                <h3 data-i18n="project1_title">Personal Portfolio for Designer</h3>
-                                <p data-i18n="project1_desc">Design and development of a portfolio website in HTML, CSS and JavaScript to showcase the achievements and services of a designer.</p>
-                                <a href="https://chakir-abdelwahed.vercel.app/" class="view-btn" data-i18n="view_details">View Details</a>
+                            <div class="awards-card">
+                                <h3><i class="fas fa-trophy" aria-hidden="true"></i> <span data-i18n="achievements">Achievements</span></h3>
+                                <ul>
+                                    <li data-i18n="achievement1">5+ Projects Completed</li>
+                                    <li data-i18n="achievement2">15+ Happy Clients</li>
+                                    <li data-i18n="achievement3">Full Stack Certification</li>
+                                    <li data-i18n="achievement4">Open Source Contributor</li>
+                                </ul>
                             </div>
                         </div>
                     </div>
-                    <div class="project-info">
-                        <div class="project-meta">
-                            <span class="project-category" data-i18n="category_frontend">Frontend</span>
-                            <span class="project-year">2025</span>
-                        </div>
-                        <h3 data-i18n="project1_title">Personal Portfolio for Designer</h3>
-                        <div class="project-tags">
-                            <span>Html</span>
-                            <span>Css</span>
-                            <span>JavaScript</span>
-                        </div>
-                    </div>
-                </div>
-                
-                <!-- Project 3 -->
-                <div class="project-card fade-in" data-category="frontend">
-                    <div class="project-image">
-                        <img src="images/construction.png" alt="Inventory Management">
-                        <div class="project-overlay">
-                            <div class="overlay-content">
-                                <h3 data-i18n="project2_title">Construction Project Portfolio</h3>
-                                <p data-i18n="project2_desc">Showcasing completed projects with detailed plans, progress tracking, and real-time updates.</p>
-                                <a href="https://constrction-project-ofyd.vercel.app/" class="view-btn" data-i18n="view_details">View Details</a>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="project-info">
-                        <div class="project-meta">
-                            <span class="project-category" data-i18n="category_frontend">Frontend</span>
-                            <span class="project-year">2024</span>
-                        </div>
-                        <h3 data-i18n="project2_title">Construction Project Portfolio</h3>
-                        <div class="project-tags">
-                            <span>React</span>
-                            <span>Css</span>
-                            <span>EmailJs</span>
-                        </div>
-                    </div>
-                </div>
-                
-                <!-- Project 3 -->
-                
-                <!-- Project 4 -->
-                <div class="project-card fade-in" data-category="frontend">
-                    <div class="project-image">
-                        <img src="https://images.unsplash.com/photo-1551650975-87deedd944c3?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1074&q=80" alt="Task Management App">
-                        <div class="project-overlay">
-                            <div class="overlay-content">
-                                <h3 data-i18n="project4_title">Task Management App</h3>
-                                <p data-i18n="project4_desc">Collaborative tool with real-time updates</p>
-                                <a href="#" class="view-btn" data-i18n="view_details">View Details</a>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="project-info">
-                        <div class="project-meta">
-                            <span class="project-category" data-i18n="category_frontend">Frontend</span>
-                            <span class="project-year">2022</span>
-                        </div>
-                        <h3 data-i18n="project4_title">Task Management App</h3>
-                        <div class="project-tags">
-                            <span>Next.js</span>
-                            <span>Express</span>
-                            <span>MongoDB</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            <div class="portfolio-cta fade-in">
-                <p data-i18n="see_more">Want to see more of my work?</p>
-                <a href="https://github.com/ABDELILAH-GH" class="btn btn-secondary magnetic">
-                    <span class="btn-text" data-i18n="view_github">View GitHub Profile</span>
-                    <span class="btn-icon"><i class="fab fa-github"></i></span>
-                </a>
-            </div>
-        </div>
-    </section>
 
-    <!-- Testimonials Section -->
-    <section class="testimonials section">
-        <div class="container">
-            <div class="section-header">
-                <h4 class="section-subtitle fade-in" data-i18n="testimonials_subtitle">Client Feedback</h4>
-                <h2 class="section-title fade-in" data-i18n="testimonials_title">Testimonials</h2>
-                <div class="section-divider fade-in"></div>
-            </div>
-            <div class="testimonial-slider fade-in">
-                <div class="testimonial-card active">
-                    <div class="testimonial-content">
-                        <div class="quote-icon">
-                            <i class="fas fa-quote-left"></i>
-                        </div>
-                        <p class="testimonial-text" data-i18n="testimonial1_text">
-                            Ghoummach delivered an outstanding personal portfolio for me. His technical skills, creativity, and attention to detail exceeded my expectations. A highly professional and impressive project!
-                        </p>
-                        <div class="testimonial-author">
-                            <img src="images/chakir_photo.png" alt="Chakir Abdelwahed" class="author-img">
-                            <div class="author-info">
-                                <h4>Chakir Abdelwahed</h4>
-                                <p data-i18n="motion_designer">Motion Designer</p>
+                    <div class="about-image fade-in">
+                        <div class="image-container">
+                            <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1172&q=80"
+                                 alt="Espace de travail de développement"
+                                 class="about-img" loading="lazy" width="1172" height="780">
+                            <div class="quote-box">
+                                <p data-i18n="quote_text">"Code is like humor. When you have to explain it, it's bad."</p>
+                                <span class="quote-author">— Cory House</span>
                             </div>
                         </div>
                     </div>
                 </div>
-                <div class="testimonial-card">
-                    <div class="testimonial-content">
-                        <div class="quote-icon"><i class="fas fa-quote-left"></i></div>
-                        <p class="testimonial-text" data-i18n="testimonial2_text">Working with Ghoummach on our inventory system was a great experience. His knowledge of Laravel and database optimization helped us build a robust solution.</p>
-                        <div class="testimonial-author">
-                            <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80" alt="Mohammed Amine" class="author-img">
-                            <div class="author-info">
-                                <h4>Mohammed Amine</h4>
-                                <p data-i18n="tech_lead">Tech Lead</p>
-                            </div>
+            </div>
+        </section>
+
+        <!-- SKILLS -->
+        <section id="skills" class="skills section" aria-labelledby="skills-title">
+            <div class="container">
+                <header class="section-header">
+                    <p class="section-subtitle fade-in" data-i18n="skills_subtitle">What I Offer</p>
+                    <h2 class="section-title fade-in" id="skills-title">
+                        <span data-i18n="skills_title1">Technical</span>
+                        <span data-i18n="skills_title2">Skills</span>
+                    </h2>
+                    <div class="section-divider fade-in" aria-hidden="true"></div>
+                </header>
+
+                <div class="skills-grid">
+                    <div class="skill-category fade-in">
+                        <div class="skill-header">
+                            <i class="fas fa-code" aria-hidden="true"></i>
+                            <h3 data-i18n="prog_languages">Programming Languages</h3>
                         </div>
-                    </div>
-                </div>
-                <div class="testimonial-dots">
-                    <span class="dot active"></span>
-                    <span class="dot"></span>
-                </div>
-            </div>
-        </div>
-    </section>
-<!-- Digital Business Cards Section -->
-<section id="digital-cards" class="digital-cards section">
-    <div class="container">
-        <div class="section-header">
-            <h4 class="section-subtitle fade-in" data-i18n="digital_cards_subtitle">NFC Digital Business Cards</h4>
-            <h2 class="section-title fade-in"><span data-i18n="digital_cards_title1">Digital</span> <span data-i18n="digital_cards_title2">Business Cards</span></h2>
-            <div class="section-divider fade-in"></div>
-            <p class="section-description fade-in" data-i18n="digital_cards_desc">Modern NFC digital business cards built with HTML, CSS and JavaScript. Tap or scan to instantly share contact information, social links and more.</p>
-        </div>
-        
-        <div class="digital-cards-grid">
-            <!-- Afrah salim
-            <div class="digital-card-item fade-in">
-                <div class="digital-card-preview">
-                    <img src="images/afrah-salim-.png" alt="Afrah Salim Card">
-                    <div class="card-overlay">
-                        <a href="https://afrah-salim-eljadida.vercel.app" target="_blank" class="card-link-btn">
-                            <i class="fas fa-external-link-alt"></i>
-                            <span data-i18n="visit_card">Visit Card</span>
-                        </a>
-                    </div>
-                </div>
-                <div class="digital-card-info">
-                    <h3>Afrah Salim</h3>
-                    <p data-i18n="card_afrah_desc">Digital business card</p>
-                    <div class="card-tags">
-                        <span>HTML</span>
-                        <span>CSS</span>
-                        <span>JS</span>
-                    </div>
-                </div> -->
-                     <!-- datameb
-            <div class="digital-card-item fade-in">
-                <div class="digital-card-preview">
-                    <img src="images/detameb.png" alt="Detameb Card">
-                    <div class="card-overlay">
-                        <a href="https://detameb.vercel.app/" target="_blank" class="card-link-btn">
-                            <i class="fas fa-external-link-alt"></i>
-                            <span data-i18n="visit_card">Visit Card</span>
-                        </a>
-                    </div>
-                </div>
-                <div class="digital-card-info">
-                    <h3>Detameb</h3>
-                    <p data-i18n="card_afrah_desc">Digital business card</p>
-                    <div class="card-tags">
-                        <span>HTML</span>
-                        <span>CSS</span>
-                        <span>JS</span>
-                    </div>
-                </div> -->
-                 <!-- kattan interiors -->
-            <div class="digital-card-item fade-in">
-                <div class="digital-card-preview">
-                    <img src="images/kattan.png" alt="Kattan Interiors Card">
-                    <div class="card-overlay">
-                        <a href="https://kattan-interiors.vercel.app" target="_blank" class="card-link-btn">
-                            <i class="fas fa-external-link-alt"></i>
-                            <span data-i18n="visit_card">Visit Card</span>
-                        </a>
-                    </div>
-                </div>
-                <div class="digital-card-info">
-                    <h3>Kattan Interiors</h3>
-                    <p data-i18n="card_kattan_desc">Digital business card</p>
-                    <div class="card-tags">
-                        <span>HTML</span>
-                        <span>CSS</span>
-                        <span>JS</span>
-                    </div>
-                </div>
-                
-            </div><!-- BlankDigi -->
-            <div class="digital-card-item fade-in">
-                <div class="digital-card-preview">
-                    <img src="images/card-blakdigi.png" alt="BlankDigi Digital Card">
-                    <div class="card-overlay">
-                        <a href="https://links.blankdigi.com" target="_blank" class="card-link-btn">
-                            <i class="fas fa-external-link-alt"></i>
-                            <span data-i18n="visit_card">Visit Card</span>
-                        </a>
-                    </div>
-                </div>
-                <div class="digital-card-info">
-                    <h3>BlankDigi</h3>
-                    <p data-i18n="card_blankdigi_desc">Digital business card</p>
-                    <div class="card-tags">
-                        <span>HTML</span>
-                        <span>CSS</span>
-                        <span>JS</span>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Follovida -->
-            <div class="digital-card-item fade-in">
-                <div class="digital-card-preview">
-                    <img src="images/card-follovida.png" alt="Follovida Digital Card">
-                    <div class="card-overlay">
-                        <a href="https://links.follovida.com" target="_blank" class="card-link-btn">
-                            <i class="fas fa-external-link-alt"></i>
-                            <span data-i18n="visit_card">Visit Card</span>
-                        </a>
-                    </div>
-                </div>
-                <div class="digital-card-info">
-                    <h3>Follovida</h3>
-                    <p data-i18n="card_follovida_desc">Digital business card</p>
-                    <div class="card-tags">
-                        <span>HTML</span>
-                        <span>CSS</span>
-                        <span>JS</span>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Baakili Ameublement -->
-            <div class="digital-card-item fade-in">
-                <div class="digital-card-preview">
-                    <img src="images/card-baakili.png" alt="Baakili Ameublement Digital Card">
-                    <div class="card-overlay">
-                        <a href="https://baakili-ammeublement-home.vercel.app/" target="_blank" class="card-link-btn">
-                            <i class="fas fa-external-link-alt"></i>
-                            <span data-i18n="visit_card">Visit Card</span>
-                        </a>
-                    </div>
-                </div>
-                <div class="digital-card-info">
-                    <h3>Baakili Ameublement</h3>
-                    <p data-i18n="card_baakili_desc">Furniture store digital card</p>
-                    <div class="card-tags">
-                        <span>HTML</span>
-                        <span>CSS</span>
-                        <span>JS</span>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Naccer Tech -->
-            <div class="digital-card-item fade-in">
-                <div class="digital-card-preview">
-                    <img src="images/card-naccer.png" alt="Naccer Tech Digital Card">
-                    <div class="card-overlay">
-                        <a href="https://naccer-tech.vercel.app/" target="_blank" class="card-link-btn">
-                            <i class="fas fa-external-link-alt"></i>
-                            <span data-i18n="visit_card">Visit Card</span>
-                        </a>
-                    </div>
-                </div>
-                <div class="digital-card-info">
-                    <h3>Naccer Tech</h3>
-                    <p data-i18n="card_naccer_desc">Technology company digital card</p>
-                    <div class="card-tags">
-                        <span>HTML</span>
-                        <span>CSS</span>
-                        <span>JS</span>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Twins Cat24 -->
-            <div class="digital-card-item fade-in">
-                <div class="digital-card-preview">
-                    <img src="images/card-twins.png" alt="Twins Cat24 Digital Card">
-                    <div class="card-overlay">
-                        <a href="https://twins-cat24.vercel.app/" target="_blank" class="card-link-btn">
-                            <i class="fas fa-external-link-alt"></i>
-                            <span data-i18n="visit_card">Visit Card</span>
-                        </a>
-                    </div>
-                </div>
-                <div class="digital-card-info">
-                    <h3>Twins Cat24</h3>
-                    <p data-i18n="card_twins_desc">E-commerce digital card</p>
-                    <div class="card-tags">
-                        <span>HTML</span>
-                        <span>CSS</span>
-                        <span>JS</span>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Lamkhiar Shoes -->
-            <div class="digital-card-item fade-in">
-                <div class="digital-card-preview">
-                    <img src="images/card-lamkhiar.png" alt="Lamkhiar Shoes Digital Card">
-                    <div class="card-overlay">
-                        <a href="https://lmkhiar-shoes.vercel.app/" target="_blank" class="card-link-btn">
-                            <i class="fas fa-external-link-alt"></i>
-                            <span data-i18n="visit_card">Visit Card</span>
-                        </a>
-                    </div>
-                </div>
-                <div class="digital-card-info">
-                    <h3>LAMKHIAR SHOES</h3>
-                    <p data-i18n="card_lamkhiar_desc">Shoe store digital card · Azemmour</p>
-                    <div class="card-tags">
-                        <span>HTML</span>
-                        <span>CSS</span>
-                        <span>JS</span>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Doukala Shop / Othman Khadim -->
-            <div class="digital-card-item fade-in">
-                <div class="digital-card-preview">
-                    <img src="images/card-doukala.png" alt="Othman Khadim Digital Card">
-                    <div class="card-overlay">
-                        <a href="https://doukala-shop.vercel.app/" target="_blank" class="card-link-btn">
-                            <i class="fas fa-external-link-alt"></i>
-                            <span data-i18n="visit_card">Visit Card</span>
-                        </a>
-                    </div>
-                </div>
-                <div class="digital-card-info">
-                    <h3>Othman Khadim</h3>
-                    <p data-i18n="card_doukala_desc">Clothing & fashion digital card · Azemmour</p>
-                    <div class="card-tags">
-                        <span>HTML</span>
-                        <span>CSS</span>
-                        <span>JS</span>
-                    </div>
-                </div>
-            </div>
-        </div>
-        
-        <div class="digital-cards-cta fade-in">
-            <p data-i18n="digital_cards_cta">Need a custom NFC digital business card for your business?</p>
-            <a href="#contact" class="btn btn-primary magnetic">
-                <span class="btn-text" data-i18n="contact_me">Contact Me</span>
-                <span class="btn-icon"><i class="fas fa-paper-plane"></i></span>
-            </a>
-        </div>
-    </div>
-</section>
-    <!-- Contact Section -->
-    <section id="contact" class="contact section">
-        <div class="container">
-            <div class="section-header">
-                <h4 class="section-subtitle fade-in" data-i18n="contact_subtitle">Let's Connect</h4>
-                <h2 class="section-title fade-in"><span data-i18n="contact_title1">Get In</span> <span data-i18n="contact_title2">Touch</span></h2>
-                <div class="section-divider fade-in"></div>
-                <p class="section-description fade-in" data-i18n="contact_desc">Have a project in mind or want to discuss potential collaboration? I'd love to hear from you.</p>
-            </div>
-            <div class="contact-content">
-                <div class="contact-info fade-in">
-                    <div class="info-card">
-                        <h3><i class="fas fa-paper-plane"></i> <span data-i18n="contact_info">Contact Information</span></h3>
-                        <ul>
-                            <li>
-                                <i class="fas fa-phone"></i>
-                                <div>
-                                    <span data-i18n="phone_label">Phone</span>
-                                    <a href="tel:+212713927870">+212 713 927 870</a>
+                        <div class="skill-meter">
+                            <div class="skill-item">
+                                <div class="skill-info"><span>C++</span><span>90%</span></div>
+                                <div class="meter" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100" aria-label="C++ 90%">
+                                    <div class="progress" style="width: 90%"></div>
                                 </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info"><span>Python</span><span>85%</span></div>
+                                <div class="meter" role="progressbar" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100" aria-label="Python 85%">
+                                    <div class="progress" style="width: 85%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info"><span>PHP</span><span>88%</span></div>
+                                <div class="meter" role="progressbar" aria-valuenow="88" aria-valuemin="0" aria-valuemax="100" aria-label="PHP 88%">
+                                    <div class="progress" style="width: 88%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info"><span>JavaScript (ES2023)</span><span>92%</span></div>
+                                <div class="meter" role="progressbar" aria-valuenow="92" aria-valuemin="0" aria-valuemax="100" aria-label="JavaScript 92%">
+                                    <div class="progress" style="width: 92%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="skill-category fade-in">
+                        <div class="skill-header">
+                            <i class="fas fa-paint-brush" aria-hidden="true"></i>
+                            <h3 data-i18n="frontend">Frontend</h3>
+                        </div>
+                        <ul class="skill-list creative">
+                            <li><span class="skill-name">React</span>
+                                <div class="skill-dots" aria-label="5 sur 5"><span class="dot active"></span><span class="dot active"></span><span class="dot active"></span><span class="dot active"></span><span class="dot active"></span></div>
                             </li>
-                            <li>
-                                <i class="fas fa-envelope"></i>
-                                <div>
-                                    <span data-i18n="email_label">Email</span>
-                                    <a href="mailto:abdelilahghoummach21@gmail.com">abdelilahghoummach21@gmail.com</a>
-                                </div>
+                            <li><span class="skill-name">Next.js</span>
+                                <div class="skill-dots" aria-label="4 sur 5"><span class="dot active"></span><span class="dot active"></span><span class="dot active"></span><span class="dot active"></span><span class="dot"></span></div>
                             </li>
-                            <li>
-                                <i class="fas fa-map-marker-alt"></i>
-                                <div>
-                                    <span data-i18n="location_label">Location</span>
-                                    <span data-i18n="location_value">Morocco (Remote)</span>
-                                    <span>El jadida</span>
-                                </div>
+                            <li><span class="skill-name">Bootstrap</span>
+                                <div class="skill-dots" aria-label="5 sur 5"><span class="dot active"></span><span class="dot active"></span><span class="dot active"></span><span class="dot active"></span><span class="dot active"></span></div>
+                            </li>
+                            <li><span class="skill-name">HTML5 / CSS3</span>
+                                <div class="skill-dots" aria-label="5 sur 5"><span class="dot active"></span><span class="dot active"></span><span class="dot active"></span><span class="dot active"></span><span class="dot active"></span></div>
                             </li>
                         </ul>
                     </div>
-                    
-                    <div class="availability-card">
-                        <h3><i class="fas fa-calendar-check"></i> <span data-i18n="availability">Availability</span></h3>
-                        <p data-i18n="availability_text">Currently accepting freelance projects. Typical response time: 24 hours.</p>
-                        <div class="social-links">
-                            <a href="https://github.com/ABDELILAH-GH" class="social-link" aria-label="GitHub">
-                                <i class="fab fa-github"></i>
-                            </a>
-                            <a href="https://www.linkedin.com/in/abdelilah-ghoummach-312091337/" class="social-link" aria-label="LinkedIn">
-                                <i class="fab fa-linkedin-in"></i>
-                            </a>
-                            <a href="#" class="social-link" aria-label="Twitter">
-                                <i class="fab fa-twitter"></i>
-                            </a>
-                            <a href="#" class="social-link" aria-label="Dev.to">
-                                <i class="fab fa-dev"></i>
-                            </a>
+
+                    <div class="skill-category fade-in">
+                        <div class="skill-header">
+                            <i class="fas fa-server" aria-hidden="true"></i>
+                            <h3 data-i18n="backend">Backend & Frameworks</h3>
+                        </div>
+                        <ul class="skill-list creative">
+                            <li><span class="skill-name">Laravel</span>
+                                <div class="skill-dots" aria-label="4 sur 5"><span class="dot active"></span><span class="dot active"></span><span class="dot active"></span><span class="dot active"></span><span class="dot"></span></div>
+                            </li>
+                            <li><span class="skill-name">Express.js</span>
+                                <div class="skill-dots" aria-label="4 sur 5"><span class="dot active"></span><span class="dot active"></span><span class="dot active"></span><span class="dot active"></span><span class="dot"></span></div>
+                            </li>
+                        </ul>
+                        <div class="additional-skills">
+                            <h4 data-i18n="databases">Databases:</h4>
+                            <div class="skill-tags">
+                                <span class="tag">MySQL</span>
+                                <span class="tag">MongoDB</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="skill-category fade-in">
+                        <div class="skill-header">
+                            <i class="fas fa-tools" aria-hidden="true"></i>
+                            <h3 data-i18n="tools">Tools & Version Control</h3>
+                        </div>
+                        <ul class="skill-list creative">
+                            <li><span class="skill-name">Git</span>
+                                <div class="skill-dots" aria-label="5 sur 5"><span class="dot active"></span><span class="dot active"></span><span class="dot active"></span><span class="dot active"></span><span class="dot active"></span></div>
+                            </li>
+                            <li><span class="skill-name">GitHub</span>
+                                <div class="skill-dots" aria-label="5 sur 5"><span class="dot active"></span><span class="dot active"></span><span class="dot active"></span><span class="dot active"></span><span class="dot active"></span></div>
+                            </li>
+                        </ul>
+
+                        <div class="language-skills">
+                            <h4 data-i18n="spoken_languages">Languages:</h4>
+                            <div class="language-item">
+                                <div class="language-info"><span data-i18n="arabic">Arabic</span><span data-i18n="native">Native</span></div>
+                                <div class="language-bar" role="progressbar" aria-valuenow="100" aria-valuemin="0" aria-valuemax="100">
+                                    <div class="fill" style="width: 100%"></div>
+                                </div>
+                            </div>
+                            <div class="language-item">
+                                <div class="language-info"><span data-i18n="french">French</span><span data-i18n="fluent">Fluent</span></div>
+                                <div class="language-bar" role="progressbar" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100">
+                                    <div class="fill" style="width: 85%"></div>
+                                </div>
+                            </div>
+                            <div class="language-item">
+                                <div class="language-info"><span data-i18n="english">English</span><span data-i18n="professional">Professional</span></div>
+                                <div class="language-bar" role="progressbar" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100">
+                                    <div class="fill" style="width: 80%"></div>
+                                </div>
+                            </div>
                         </div>
                     </div>
                 </div>
-                
-                <div class="contact-form fade-in">
-                    <form id="form" class="form-elements">
-                        <div class="form-header">
-                            <h3 data-i18n="send_message">Send Me a Message</h3>
-                            <p data-i18n="form_desc">Fill out the form below and I'll get back to you as soon as possible.</p>
-                        </div>
+            </div>
+        </section>
 
-                        <div class="form-group">
-                            <input type="text" id="fullname" name="fullname" required>
-                            <label for="fullname" data-i18n="your_name">Your Name</label>
-                            <div class="underline"></div>
-                            <span class="error-message"></span>
-                        </div>
+        <!-- PORTFOLIO -->
+        <section id="portfolio" class="portfolio section" aria-labelledby="portfolio-title">
+            <div class="container">
+                <header class="section-header">
+                    <p class="section-subtitle fade-in" data-i18n="portfolio_subtitle">Recent Work</p>
+                    <h2 class="section-title fade-in" id="portfolio-title">
+                        <span data-i18n="portfolio_title1">Featured</span>
+                        <span data-i18n="portfolio_title2">Projects</span>
+                    </h2>
+                    <div class="section-divider fade-in" aria-hidden="true"></div>
+                    <p class="section-description fade-in" data-i18n="portfolio_desc">A selection of my most impactful projects built with modern technologies.</p>
+                </header>
 
-                        <div class="form-group">
-                            <input type="email" id="email" name="email" required>
-                            <label for="email" data-i18n="your_email">Email Address</label>
-                            <div class="underline"></div>
-                            <span class="error-message"></span>
-                        </div>
+                <div class="portfolio-filter fade-in" role="group" aria-label="Filtrer les projets">
+                    <button type="button" class="filter-btn active" data-filter="all" aria-pressed="true" data-i18n="all_projects">All Projects</button>
+                    <button type="button" class="filter-btn" data-filter="frontend" aria-pressed="false" data-i18n="filter_frontend">Frontend</button>
+                    <button type="button" class="filter-btn" data-filter="backend" aria-pressed="false" data-i18n="filter_backend">Backend</button>
+                    <button type="button" class="filter-btn" data-filter="fullstack" aria-pressed="false" data-i18n="filter_fullstack">Full Stack</button>
+                </div>
 
-                        <div class="form-group">
-                            <input type="tel" id="phone" name="phone" required>
-                            <label for="phone" data-i18n="your_phone">Phone Number</label>
-                            <div class="underline"></div>
-                            <span class="error-message"></span>
-                        </div>
+                <div class="portfolio-grid" aria-live="polite"></div>
+                <p id="portfolio-data-status" class="portfolio-data-status" role="status" aria-live="polite"></p>
 
-                        <div class="form-group">
-                            <textarea id="message" name="message" rows="5" required></textarea>
-                            <label for="message" data-i18n="your_message">Your Message</label>
-                            <div class="underline"></div>
-                            <span class="error-message"></span>
-                        </div>
-
-                        <button type="submit" class="btn btn-primary magnetic">
-                            <span class="btn-text" data-i18n="send_btn">Send Message</span>
-                            <span class="btn-icon"><i class="fas fa-paper-plane"></i></span>
-                        </button>
-
-                        <div id="success-msg" style="color:green; margin-top:10px;"></div>
-                    </form>
+                <div class="portfolio-cta fade-in">
+                    <p data-i18n="see_more">Want to see more of my work?</p>
+                    <a href="https://github.com/ABDELILAH-GH" target="_blank" rel="noopener noreferrer" class="btn btn-secondary magnetic">
+                        <span class="btn-text" data-i18n="view_github">View GitHub Profile</span>
+                        <span class="btn-icon" aria-hidden="true"><i class="fab fa-github"></i></span>
+                    </a>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- Footer -->
+        <!-- TESTIMONIALS -->
+        <section class="testimonials section" aria-labelledby="testimonials-title">
+            <div class="container">
+                <header class="section-header">
+                    <p class="section-subtitle fade-in" data-i18n="testimonials_subtitle">Client Feedback</p>
+                    <h2 class="section-title fade-in" id="testimonials-title" data-i18n="testimonials_title">Testimonials</h2>
+                    <div class="section-divider fade-in" aria-hidden="true"></div>
+                </header>
+
+                <div class="testimonial-slider fade-in">
+                    <div class="testimonial-card active" role="group" aria-roledescription="témoignage" aria-label="1 sur 2">
+                        <div class="testimonial-content">
+                            <div class="quote-icon" aria-hidden="true"><i class="fas fa-quote-left"></i></div>
+                            <p class="testimonial-text" data-i18n="testimonial1_text">
+                                Ghoummach delivered an outstanding personal portfolio for me. His technical skills, creativity, and attention to detail exceeded my expectations.
+                            </p>
+                            <div class="testimonial-author">
+                                <img src="images/chakir_photo.png" alt="Portrait de Chakir Abdelwahed" class="author-img" loading="lazy" width="48" height="48">
+                                <div class="author-info">
+                                    <h4>Chakir Abdelwahed</h4>
+                                    <p data-i18n="motion_designer">Motion Designer</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card" role="group" aria-roledescription="témoignage" aria-label="2 sur 2">
+                        <div class="testimonial-content">
+                            <div class="quote-icon" aria-hidden="true"><i class="fas fa-quote-left"></i></div>
+                            <p class="testimonial-text" data-i18n="testimonial2_text">Working with Ghoummach on our inventory system was a great experience. His knowledge of Laravel and database optimization helped us build a robust solution.</p>
+                            <div class="testimonial-author">
+                                <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&w=1170&q=80"
+                                     alt="Portrait de Mohammed Amine" class="author-img" loading="lazy" width="48" height="48">
+                                <div class="author-info">
+                                    <h4>Mohammed Amine</h4>
+                                    <p data-i18n="tech_lead">Tech Lead</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-dots" role="tablist" aria-label="Sélection du témoignage">
+                        <button type="button" class="dot active" role="tab" aria-selected="true" aria-label="Témoignage 1"></button>
+                        <button type="button" class="dot" role="tab" aria-selected="false" aria-label="Témoignage 2"></button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- DIGITAL CARDS -->
+        <section id="digital-cards" class="digital-cards section" aria-labelledby="digital-cards-title">
+            <div class="container">
+                <header class="section-header">
+                    <p class="section-subtitle fade-in" data-i18n="digital_cards_subtitle">NFC Digital Business Cards</p>
+                    <h2 class="section-title fade-in" id="digital-cards-title">
+                        <span data-i18n="digital_cards_title1">Digital</span>
+                        <span data-i18n="digital_cards_title2">Business Cards</span>
+                    </h2>
+                    <div class="section-divider fade-in" aria-hidden="true"></div>
+                    <p class="section-description fade-in" data-i18n="digital_cards_desc">Modern NFC digital business cards built with HTML, CSS and JavaScript.</p>
+                </header>
+
+                <div class="digital-cards-grid" aria-live="polite"></div>
+
+                <div class="digital-cards-cta fade-in">
+                    <p data-i18n="digital_cards_cta">Need a custom NFC digital business card for your business?</p>
+                    <a href="#contact" class="btn btn-primary magnetic">
+                        <span class="btn-text" data-i18n="contact_me">Contact Me</span>
+                        <span class="btn-icon" aria-hidden="true"><i class="fas fa-paper-plane"></i></span>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTACT -->
+        <section id="contact" class="contact section" aria-labelledby="contact-title">
+            <div class="container">
+                <header class="section-header">
+                    <p class="section-subtitle fade-in" data-i18n="contact_subtitle">Let's Connect</p>
+                    <h2 class="section-title fade-in" id="contact-title">
+                        <span data-i18n="contact_title1">Get In</span>
+                        <span data-i18n="contact_title2">Touch</span>
+                    </h2>
+                    <div class="section-divider fade-in" aria-hidden="true"></div>
+                    <p class="section-description fade-in" data-i18n="contact_desc">Have a project in mind? I'd love to hear from you.</p>
+                </header>
+
+                <div class="contact-content">
+                    <div class="contact-info fade-in">
+                        <div class="info-card">
+                            <h3><i class="fas fa-paper-plane" aria-hidden="true"></i> <span data-i18n="contact_info">Contact Information</span></h3>
+                            <ul>
+                                <li>
+                                    <i class="fas fa-phone" aria-hidden="true"></i>
+                                    <div>
+                                        <span data-i18n="phone_label">Phone</span>
+                                        <a href="tel:+212713927870">+212 713 927 870</a>
+                                    </div>
+                                </li>
+                                <li>
+                                    <i class="fas fa-envelope" aria-hidden="true"></i>
+                                    <div>
+                                        <span data-i18n="email_label">Email</span>
+                                        <a href="mailto:abdelilahghoummach21@gmail.com">abdelilahghoummach21@gmail.com</a>
+                                    </div>
+                                </li>
+                                <li>
+                                    <i class="fas fa-map-marker-alt" aria-hidden="true"></i>
+                                    <div>
+                                        <span data-i18n="location_label">Location</span>
+                                        <span data-i18n="location_value">Morocco (El Jadida)</span>
+                                    </div>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <div class="availability-card">
+                            <h3><i class="fas fa-calendar-check" aria-hidden="true"></i> <span data-i18n="availability">Availability</span></h3>
+                            <p data-i18n="availability_text">Currently accepting freelance projects. Typical response time: 24 hours.</p>
+                            <div class="social-links">
+                                <a href="https://github.com/ABDELILAH-GH" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Profil GitHub">
+                                    <i class="fab fa-github" aria-hidden="true"></i>
+                                </a>
+                                <a href="https://www.linkedin.com/in/abdelilah-ghoummach-312091337/" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Profil LinkedIn">
+                                    <i class="fab fa-linkedin-in" aria-hidden="true"></i>
+                                </a>
+                                <a href="https://www.instagram.com/abdelilah.ghoummach/" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Profil Instagram">
+                                    <i class="fab fa-instagram" aria-hidden="true"></i>
+                                </a>
+                                <a href="#" class="social-link" aria-label="Profil Dev.to">
+                                    <i class="fab fa-dev" aria-hidden="true"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="contact-form fade-in">
+                        <form id="form" novalidate>
+                            <div class="form-header">
+                                <h3 data-i18n="send_message">Send Me a Message</h3>
+                                <p data-i18n="form_desc">Fill out the form below and I'll get back to you as soon as possible.</p>
+                            </div>
+
+                            <div class="form-group">
+                                <input type="text" id="fullname" name="fullname" placeholder=" " required autocomplete="name" aria-required="true">
+                                <label for="fullname" data-i18n="your_name">Your Name</label>
+                                <div class="underline" aria-hidden="true"></div>
+                                <span class="error-message" role="alert"></span>
+                            </div>
+
+                            <div class="form-group">
+                                <input type="email" id="email" name="email" placeholder=" " required autocomplete="email" aria-required="true">
+                                <label for="email" data-i18n="your_email">Email Address</label>
+                                <div class="underline" aria-hidden="true"></div>
+                                <span class="error-message" role="alert"></span>
+                            </div>
+
+                            <div class="form-group">
+                                <input type="tel" id="phone" name="phone" placeholder=" " required autocomplete="tel" inputmode="numeric" pattern="[0-9]{10}" aria-required="true">
+                                <label for="phone" data-i18n="your_phone">Phone Number</label>
+                                <div class="underline" aria-hidden="true"></div>
+                                <span class="error-message" role="alert"></span>
+                            </div>
+
+                            <div class="form-group">
+                                <textarea id="message" name="message" rows="5" placeholder=" " required aria-required="true"></textarea>
+                                <label for="message" data-i18n="your_message">Your Message</label>
+                                <div class="underline" aria-hidden="true"></div>
+                                <span class="error-message" role="alert"></span>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary magnetic">
+                                <span class="btn-text" data-i18n="send_btn">Send Message</span>
+                                <span class="btn-icon" aria-hidden="true"><i class="fas fa-paper-plane"></i></span>
+                            </button>
+
+                            <div id="success-msg" role="status" aria-live="polite"></div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
     <footer class="footer">
         <div class="container">
             <div class="footer-content">
                 <div class="footer-col">
                     <div class="logo">
-                        <h2>Ghoummach <span>Abdelilah</span></h2>
+                        <p class="logo-title">Ghoummach <span>Abdelilah</span></p>
                         <p class="tagline" data-i18n="footer_tagline">Full Stack Developer</p>
                     </div>
                     <p class="footer-text" data-i18n="footer_text">Building robust web applications with modern technologies.</p>
                 </div>
-                <div class="footer-col">
-                    <h3 data-i18n="quick_links">Quick Links</h3>
+
+                <nav class="footer-col" aria-labelledby="footer-quick-links">
+                    <h3 id="footer-quick-links" data-i18n="quick_links">Quick Links</h3>
                     <ul class="footer-links">
                         <li><a href="#home" data-i18n="nav_home">Home</a></li>
                         <li><a href="#about" data-i18n="nav_about">About</a></li>
                         <li><a href="#skills" data-i18n="nav_skills">Skills</a></li>
                         <li><a href="#portfolio" data-i18n="nav_projects">Projects</a></li>
+                        <li><a href="#digital-cards" data-i18n="nav_cards">Digital Cards</a></li>
                         <li><a href="#contact" data-i18n="nav_contact">Contact</a></li>
                     </ul>
-                </div>
-                <div class="footer-col">
-                    <h3 data-i18n="services">Services</h3>
+                </nav>
+
+                <nav class="footer-col" aria-labelledby="footer-services">
+                    <h3 id="footer-services" data-i18n="services">Services</h3>
                     <ul class="footer-links">
-                        <li><a href="#" data-i18n="service1">Web Development</a></li>
-                        <li><a href="#" data-i18n="service2">Full Stack Applications</a></li>
-                        <li><a href="#" data-i18n="service3">API Development</a></li>
-                        <li><a href="#" data-i18n="service4">Database Design</a></li>
-                        <li><a href="#" data-i18n="service5">Frontend Development</a></li>
+                        <li><a href="#contact" data-i18n="service1">Web Development</a></li>
+                        <li><a href="#contact" data-i18n="service2">Full Stack Applications</a></li>
+                        <li><a href="#contact" data-i18n="service3">API Development</a></li>
+                        <li><a href="#contact" data-i18n="service4">Database Design</a></li>
+                        <li><a href="#contact" data-i18n="service5">Frontend Development</a></li>
                     </ul>
-                </div>
+                </nav>
+
                 <div class="footer-col">
                     <h3 data-i18n="connect">Connect</h3>
                     <ul class="footer-contact">
-                        <li><i class="fas fa-phone"></i> +212 713 927 870</li>
-                        <li><i class="fas fa-envelope"></i> abdelilahghoummach21@gmail.com</li>
-                        <li><i class="fas fa-map-marker-alt"></i> Morocco</li>
+                        <li><i class="fas fa-phone" aria-hidden="true"></i> <a href="tel:+212713927870">+212 713 927 870</a></li>
+                        <li><i class="fas fa-envelope" aria-hidden="true"></i> <a href="mailto:abdelilahghoummach21@gmail.com">abdelilahghoummach21@gmail.com</a></li>
+                        <li><i class="fas fa-map-marker-alt" aria-hidden="true"></i> Morocco</li>
                     </ul>
                     <div class="footer-social">
-                        <a href="https://github.com/ABDELILAH-GH" aria-label="GitHub"><i class="fab fa-github"></i></a>
-                        <a href="https://www.linkedin.com/in/abdelilah-ghoummach-312091337/" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
-                        <a href="https://www.instagram.com/abdelilah.ghoummach/" aria-label="instagram"><i class="fab fa-instagram"></i></a>
-                        <a href="#" aria-label="Dev.to"><i class="fab fa-dev"></i></a>
+                        <a href="https://github.com/ABDELILAH-GH" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fab fa-github" aria-hidden="true"></i></a>
+                        <a href="https://www.linkedin.com/in/abdelilah-ghoummach-312091337/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fab fa-linkedin-in" aria-hidden="true"></i></a>
+                        <a href="https://www.instagram.com/abdelilah.ghoummach/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fab fa-instagram" aria-hidden="true"></i></a>
+                        <a href="#" aria-label="Dev.to"><i class="fab fa-dev" aria-hidden="true"></i></a>
                     </div>
                 </div>
             </div>
+
             <div class="footer-bottom">
                 <p>&copy; <span id="year"></span> Ghoummach Abdelilah. <span data-i18n="all_rights">All rights reserved.</span></p>
                 <div class="legal-links">
@@ -1047,11 +666,82 @@
         </div>
     </footer>
 
-    <!-- Back to Top Button -->
-    <a href="#home" class="back-to-top" aria-label="Back to top">
-        <i class="fas fa-arrow-up"></i>
+    <!-- Back to Top -->
+    <a href="#home" class="back-to-top" aria-label="Retour en haut" aria-hidden="true" tabindex="-1">
+        <i class="fas fa-arrow-up" aria-hidden="true"></i>
     </a>
-    
-    <script src="script.js"></script>
+<!-- ======================================================================
+     AI CHATBOT — Assistant spécialisé Ghoummach Abdelilah
+     ====================================================================== -->
+<div id="chatbot" class="chatbot" role="region" aria-label="Assistant virtuel">
+    <!-- Bouton flottant pour ouvrir/fermer -->
+    <button type="button"
+            class="chatbot-toggle"
+            id="chatbot-toggle"
+            aria-expanded="false"
+            aria-controls="chatbot-panel"
+            aria-label="Ouvrir l'assistant">
+        <i class="fas fa-robot" aria-hidden="true"></i>
+        <span class="chatbot-toggle-text" data-i18n="chatbot_toggle">Ask me</span>
+        <span class="chatbot-badge" aria-hidden="true">1</span>
+    </button>
+
+    <!-- Panneau du chatbot -->
+    <div class="chatbot-panel" id="chatbot-panel" aria-hidden="true" role="dialog" aria-modal="false" aria-labelledby="chatbot-title">
+
+        <!-- En-tête -->
+        <header class="chatbot-header">
+            <div class="chatbot-header-info">
+                <div class="chatbot-avatar" aria-hidden="true">
+                    <i class="fas fa-terminal"></i>
+                </div>
+                <div>
+                    <h3 id="chatbot-title" class="chatbot-title" data-i18n="chatbot_title">AI Assistant</h3>
+                    <p class="chatbot-status">
+                        <span class="status-dot" aria-hidden="true"></span>
+                        <span data-i18n="chatbot_online">Online · Répond instantanément</span>
+                    </p>
+                </div>
+            </div>
+            <button type="button"
+                    class="chatbot-close"
+                    id="chatbot-close"
+                    aria-label="Fermer l'assistant">
+                <i class="fas fa-times" aria-hidden="true"></i>
+            </button>
+        </header>
+
+        <!-- Messages -->
+        <div class="chatbot-messages" id="chatbot-messages" role="log" aria-live="polite" aria-atomic="false">
+            <!-- Les messages sont injectés par JS -->
+        </div>
+
+        <!-- Suggestions rapides -->
+        <div class="chatbot-suggestions" id="chatbot-suggestions" role="group" aria-label="Questions suggérées">
+            <!-- Injectées par JS -->
+        </div>
+
+        <!-- Zone de saisie -->
+        <form class="chatbot-input-area" id="chatbot-form" autocomplete="off">
+            <label for="chatbot-input" class="visually-hidden">Votre question</label>
+            <input type="text"
+                   id="chatbot-input"
+                   class="chatbot-input"
+                   placeholder="Posez votre question..."
+                   data-i18n-placeholder="chatbot_placeholder"
+                   maxlength="200"
+                   aria-describedby="chatbot-hint">
+            <button type="submit" class="chatbot-send" aria-label="Envoyer le message">
+                <i class="fas fa-paper-plane" aria-hidden="true"></i>
+            </button>
+        </form>
+        <p class="chatbot-hint" id="chatbot-hint" data-i18n="chatbot_hint">
+            Réponses basées uniquement sur le profil de Ghoummach.
+        </p>
+    </div>
+</div>
+    <script src="js/utils.js" defer></script>
+    <script src="js/portfolio-renderer.js" defer></script>
+    <script src="script.js" defer></script>
 </body>
 </html>
