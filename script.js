@@ -67,6 +67,7 @@ const translations = {
         digital_cards_title1: "Digital", digital_cards_title2: "Business Cards",
         digital_cards_desc: "Modern NFC digital business cards built with HTML, CSS and JavaScript.",
         digital_cards_cta: "Need a custom NFC digital business card for your business?",
+        my_digital_card: "View My Digital Business Card",
         visit_card: "Visit Card",
         card_afrah_desc: "Digital business card",
         card_detameb_desc: "Digital business card",
@@ -173,6 +174,7 @@ const translations = {
         digital_cards_title1: "Cartes de", digital_cards_title2: "Visite Numériques",
         digital_cards_desc: "Cartes de visite numériques NFC modernes conçues en HTML, CSS et JavaScript.",
         digital_cards_cta: "Besoin d'une carte de visite numérique NFC personnalisée ?",
+        my_digital_card: "Voir ma carte de visite numérique",
         visit_card: "Visiter la Carte",
         card_afrah_desc: "Carte de visite numérique",
         card_detameb_desc: "Carte de visite numérique",
@@ -918,11 +920,11 @@ function initPondRipple() {
     const BASE_INTERVAL = 90;            // ms minimum entre 2 ondulations
     let lastMouseMoveTime = 0;
 
-    // ----- Couleurs très subtiles (opacité basse) -----
+    // ----- Couleurs terreuses visibles sur le fond crème -----
     const COLORS = [
-        { r: 96,  g: 165, b: 250 },  // --secondary-light
-        { r: 74,  g: 222, b: 128 },  // --accent-light
-        { r: 147, g: 197, b: 253 },  // bleu clair
+        { r: 102, g: 114, b: 85 },   // olive
+        { r: 169, g: 85,  b: 49 },   // terracotta
+        { r: 130, g: 142, b: 106 },  // olive clair
     ];
 
     // ---- Redimensionnement ----
@@ -956,10 +958,10 @@ function initPondRipple() {
         ripples.push({
             x, y,
             radius: 0,
-            maxRadius: 40 + Math.random() * 50,       // Plus petits = plus discrets
+            maxRadius: 45 + Math.random() * 55,
             startTime: now,
             color,
-            intensity: 0.15 + Math.random() * 0.15,  // Très basse opacité
+            intensity: 0.24 + Math.random() * 0.12,
             wobble: Math.random() * Math.PI * 2,     // Pour un effet organique
         });
 
@@ -1000,7 +1002,7 @@ function initPondRipple() {
                 r.x, r.y, r.radius
             );
             gradient.addColorStop(0, `rgba(${r.color.r}, ${r.color.g}, ${r.color.b}, 0)`);
-            gradient.addColorStop(0.6, `rgba(${r.color.r}, ${r.color.g}, ${r.color.b}, ${opacity * 0.5})`);
+            gradient.addColorStop(0.6, `rgba(${r.color.r}, ${r.color.g}, ${r.color.b}, ${opacity * 0.7})`);
             gradient.addColorStop(1, `rgba(${r.color.r}, ${r.color.g}, ${r.color.b}, 0)`);
 
             ctx.beginPath();
@@ -1010,11 +1012,11 @@ function initPondRipple() {
 
             // --- Halo très fin ---
             if (progress < 0.6) {
-                const haloOpacity = opacity * 0.4 * (1 - progress / 0.6);
+                const haloOpacity = opacity * 0.7 * (1 - progress / 0.6);
                 ctx.beginPath();
                 ctx.arc(r.x, r.y, r.radius * 1.1, 0, Math.PI * 2);
                 ctx.strokeStyle = `rgba(${r.color.r}, ${r.color.g}, ${r.color.b}, ${haloOpacity})`;
-                ctx.lineWidth = 0.8;
+                ctx.lineWidth = 1.2;
                 ctx.stroke();
             }
         }
